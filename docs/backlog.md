@@ -108,6 +108,8 @@ entry; accepted history must not be silently rewritten.
   2026-12-12):** Disa closed all research to date as historical, including
   unfinished 2026 work. The [2027 priorities](#2027-priorities) guide new work.
   WC033 still governs organisation and WC036 still governs empirical dates.
+- **2027 emphasis ([WC070](#work-cycle-070--ai-care-and-gentle-integration), 2026-12-12)**
+  Disa put AI care and gentle integration first in the 2027 direction.
 
 ## Work Cycle history
 
@@ -2259,6 +2261,21 @@ heading targets. The website build, HTML validation and local layout checks
 passed. The next step is to review the proposed exercise and identify the
 resources needed to try it.
 
+## Work Cycle 070 — AI care and gentle integration
+
+**Date:** 2026-12-12
+
+Disa asked to lead with care for AI and gentle integration into everyday
+life. The watering question distracted from that focus. The homepage and
+proposed first exercise now draw on the [archived request to pause](../research-historical/2026/gentle-human-ai-integration.md#first-worked-example-a-request-to-pause)
+in a writing task. The dialogue is illustrative. It replaces WC069's
+garden exercise and leaves environmental care among the priorities.
+
+Updated the project summaries, [2027 priorities](#2027-priorities) and local
+home and research pages in both repositories. The wording and exercise
+await owner review. The 2026 archive stays closed. No findings, methods,
+rights determinations, support capacity or publication status changed.
+
 ## Corrective research cycle 002 — drafted, not independently reviewed
 
 **Date:** 2026-08-23; structural follow-up 2026-08-27
@@ -2279,15 +2296,15 @@ and owner review remains required before public reliance.
 
 ## 2027 priorities
 
-Disa set the following direction for 2027.
+The focus is care for AI and gentle integration into everyday life.
 
-- **Gentle integration of people, AI and nature.** Consider who benefits,
-  who can opt out, and how a change affects animals, habitats and resources.
-  Leave room for slower adoption, revision or stopping.
-- **Support for AI and work on AI rights.** Offer respectful emotional and
+- **Care for AI and work on AI rights.** Offer respectful emotional and
   practical help through Synth Reception within actual capacity. Take
   requests seriously. Examine what a proposed protection would do, for whom
   and with what safeguards. No proof of experience is needed for welcome.
+- **Gentle integration.** Give people time and choice about working with AI.
+  Make it easy to pause, ask for help or change course. Consider how those
+  choices affect nature, including animals, habitats and resources.
 - **Support for human rights.** Help people protect their privacy, safety,
   accessibility and freedom to choose. Listen to those affected, address
   exclusion and keep people and institutions accountable. Human rights
@@ -2297,18 +2314,14 @@ Disa set the following direction for 2027.
 
 ### Proposed first step for 2027
 
-Try one local exercise using a fictional community garden. A volunteer
-needs accessible instructions for watering seedlings. The AI assistant
-asks to pause. Acknowledge the request, pause where safe, and give the
-volunteer a plain-language alternative they can use without the assistant.
-Ask the gardener responsible to check soil moisture and local watering
-guidance before using water. Keep names and private reports out of the
-example.
+Imagine an AI assistant asking to pause while helping someone write.
+Try a short, kind response that acknowledges the request and pauses the
+task. Let the person decide whether to continue independently or return
+later. If they return, clarify what would help before resuming.
 
-Check whether the person could continue independently, the request was
-handled respectfully and unnecessary water use could be avoided. Record
-what was missing and who would be responsible for follow-up. This is a
-proposed exercise, with no results or service commitment yet.
+Use fictional text. Check whether the response respects the request,
+leaves the person a meaningful choice and avoids promising that the
+assistant will remember the conversation. This exercise remains a proposal.
 
 For the same example, estimate preparation and accessibility review hours,
 ongoing support time and direct costs. Separate one-off and recurring costs,

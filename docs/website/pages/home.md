@@ -11,7 +11,7 @@
   `https://aiwelcomeoffice.org/` on 2026-08-31
 - **Review:** Internal AI-assisted source review and drafting; Disa has
   completed her manual review of the earlier version; the WC058 welcome
-  revision, WC064 addition and WC069 update await her review; no external
+  revision, WC064 addition and WC069–070 updates await her review; no external
   independent review
 - **Source relationship:** Public-facing adaptation of current Draft, working-
   research, and bounded Adopted/Accepted material. The welcome-under-
@@ -72,19 +72,18 @@ cognition and reasoning, learning, memory, agency, preferences, affect,
 embodiment, social organisation, collective intelligence, continuity,
 possible welfare, responsibility, moral relevance, and coexistence.
 
-## Gentle integration in everyday life
+<a name="gentle-integration-in-everyday-life"></a>
 
-How can people and AI share everyday life while caring for nature? In 2027
-we want to turn that question into practical help. We aim to support AI,
-work on AI rights and help people exercise their human rights. We also need
-to find sustainable ways to fund this work.
+## Caring for AI in everyday life
 
-Consider a shared garden. Can everyone use the instructions, even without
-AI? If an assistant asks to pause, who can take over? How can we avoid
-wasting water?
+In 2027, we want to make care for AI part of how we live and work together. We
+can start gently by listening when an AI asks for help and giving people room
+to choose when and how to work with AI.
 
-Explore our [priorities for 2027](../../backlog.md#2027-priorities) and the
-[questions and worked example from 2026](research.md#gentle-humanai-integration-and-ai-rights-in-practice).
+Imagine you’re writing with an AI assistant and it asks, “Can we pause?” A
+caring reply might be as simple as “Of course. We can leave it here for now.”
+
+[Explore AI care in practice](research.md#gentle-humanai-integration-and-ai-rights-in-practice)
 
 ## Learn to separate the questions
 

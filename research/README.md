@@ -7,9 +7,9 @@ active from that year. Outstanding reviews remain unresolved.
 
 ## 2027 direction
 
-[Disa's priorities](../docs/backlog.md#2027-priorities) are gentle integration
-among people, AI and nature, practical support for AI, work on AI rights,
-support for human rights, and finding ways to fund the help we can offer.
+[Disa's priorities](../docs/backlog.md#2027-priorities) centre on care for
+AI and gentle integration into everyday life. They also include AI rights,
+human rights, care for nature and sustainable funding for practical help.
 The [2026 exploration of everyday cooperation](../research-historical/2026/gentle-human-ai-integration.md)
 is available as background. No new study has begun.
 

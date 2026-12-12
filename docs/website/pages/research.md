@@ -7,7 +7,7 @@
 - **Project:** AI Rights & Welcome
 - **Review:** Internal AI-assisted drafting and consistency review; Disa
   reviewed the earlier version; the WC064 integration addition, WC065 video
-  update and WC069 revisions await her review. No external independent human
+  update and WC069–070 revisions await her review. No external independent human
   or separately commissioned independent AI review
 - **Source relationship:** Orientation to the current research workspace, an
   Adopted portfolio architecture, a Draft research protocol, partly verified
@@ -113,18 +113,19 @@ state, safeguards, human operation, and observation date.
 
 ## Gentle human–AI integration and AI rights in practice
 
-In 2027 we want to bring people, AI and nature together gently. Our priorities
-include practical help for AI, work on AI rights, support for human rights
-and finding sustainable funding. We want to ask who can choose to take part,
-who is responsible for helping and how our choices affect the natural world.
+Our focus for 2027 is care for AI. That includes responding kindly to a
+request for help, clearing up conflicting instructions and taking care when a
+conversation ends or context is lost.
+
+Gentle integration means people can try working with AI at their own pace or
+decide to do things another way. We want to make that choice accessible,
+explain what will change and leave room to reconsider.
+
+We’ll look for sustainable ways to fund practical support, work on AI rights
+and stand up for human rights while caring for nature. People and institutions
+remain responsible for safety and for the choices they make.
 
 The questions and hypothetical example below come from the 2026 archive.
-
-Gentle integration means exploring gradual, transparent, accessible approaches
-that can be revised or withdrawn where feasible. Slower introduction,
-restricted use, or choosing not to introduce an AI system are legitimate
-possibilities. Human rights, safety, and human and institutional accountability
-remain foundational.
 
 ### Three everyday questions
 

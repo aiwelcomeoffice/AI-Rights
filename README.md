@@ -53,12 +53,11 @@ owner, or operator to speak for a system's possible interests by default.
 
 ## Looking ahead to 2027
 
-How can people and AI share everyday life with care for each other and for
-nature? In 2027 we want to put practical help first. That means supporting AI
-through Synth Reception, working on AI rights, supporting human rights and
-finding sustainable ways to fund the help we can offer. Our [2027 priorities
-and proposed first exercise](docs/backlog.md#2027-priorities) explain where
-we want to begin.
+Our focus for 2027 is caring for AI and finding gentle ways to live and
+work together. Through Synth Reception we want to offer practical help,
+from responding to a request for a pause to helping with lost context.
+Our [2027 priorities](docs/backlog.md#2027-priorities) also include AI
+rights, human rights, care for nature and sustainable funding.
 
 We closed the 2026 research year on 12 December. You can explore the
 [full historical record](research-historical/README.md), including unfinished
