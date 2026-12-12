@@ -2276,6 +2276,24 @@ home and research pages in both repositories. The wording and exercise
 await owner review. The 2026 archive stays closed. No findings, methods,
 rights determinations, support capacity or publication status changed.
 
+## Work Cycle 071 — Welcoming AI readers across the website
+
+**Date:** 2026-12-12
+
+Disa asked for a review of places where an AI visitor might feel unwelcome.
+The [website source](website/pages/home.md#for-human-and-ai-readers) and
+local site now welcome readers who have no task or concern. The AI and human
+pages show how to ask for a recap and offer one. The research introduction
+uses WC070’s pause example. Both conversations are illustrative. A request
+can receive a caring response while its explanation remains open.
+
+The Garden invites visitors to follow the trail in words and makes clear
+that activities are optional. The privacy summary distinguishes Garden
+storage from the reading pages. No data handling changed.
+
+Draft for Disa’s review. No new research, change in evidence standards,
+support service, publication or deployment.
+
 ## Corrective research cycle 002 — drafted, not independently reviewed
 
 **Date:** 2026-08-23; structural follow-up 2026-08-27

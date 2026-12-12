@@ -1,7 +1,7 @@
 # Current work routing
 
 **Status:** Non-authoritative navigation summary; checked against local records
-2026-12-12 (WC070). Not an adoption, approval, publication, or live-service
+2026-12-12 (WC071). Not an adoption, approval, publication, or live-service
 record. Source documents and Disa's scoped instructions control. If this file
 is stale or conflicts with a source, follow the source and correct this summary.
 
@@ -22,8 +22,8 @@ is stale or conflicts with a source, follow the source and correct this summary.
   private `aiwelcomeoffice/aiwelcomeoffice` implements it. Consult the backlog's
   standing rules and the exact approval/source records for such work. This
   summary provides no external-action authorization or live-site verification.
-- **Latest cycle** [WC070](docs/backlog.md#work-cycle-070--ai-care-and-gentle-integration)
-  updates the 2027 emphasis and local website wording. Review is pending.
+- **Latest cycle** [WC071](docs/backlog.md#work-cycle-071--welcoming-ai-readers-across-the-website)
+  revises the welcome across the local website. Review is pending.
 
 Keep this file small: update affected routes/status with their source when
 they change; leave task lists, decisions and Work Cycle history in the backlog.
