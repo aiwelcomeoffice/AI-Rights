@@ -1,63 +1,30 @@
-# Research Workspace
+# Research workspace
 
-This is the current and forward-looking research area for **AI Rights &
-Welcome**, an **AI Welcome Office** project. AI Welcome Office is the
-organisation and publisher; the records retain their own verification and
-project-position status.
+**2026 research closed on 12 December 2026.** The [2026 archive](../research-historical/2026/README.md)
+and [earlier historical baseline](../research-historical/ai-consciousness-baseline-2026/README.md)
+preserve the full record. No study, intake, audit or monitoring task remains
+active from that year. Outstanding reviews remain unresolved.
 
-This directory is the default home for active applied civic-transition
-research, integration research, system/change assessment, evidence-to-
-governance triggers, bounded contemporary evidence intake, and research on
-rapidly changing systems. It contains traceable working material. It is not,
-by itself, an endorsed evidence base or project position.
+## 2027 direction
 
-Completed or dated research products may be preserved under the
-[`research-historical/` boundary](../research-historical/README.md). Use the
-following specific applicability rule: **Historical for current-system
-applicability:** empirical AI evidence, studied systems, observed deployments,
-or concrete system events whose relevant target predates 2026. Use the real
-target/evidence date, not a later publication or project-edit date.
-Historical placement does not mean false, obsolete, disproven, or superseded,
-and it does not change a document's own status. Historical evidence may inform
-current work, but current-system assessment must separately establish
-validity and transferability for the defined target. Conceptual and other non-
-AI-empirical work retains the relevance supported by its own claims and
-methods; age alone does not make it obsolete.
+[Disa's priorities](../docs/backlog.md#2027-priorities) are gentle integration
+among people, AI and nature, practical support for AI, work on AI rights,
+support for human rights, and finding ways to fund the help we can offer.
+The [2026 exploration of everyday cooperation](../research-historical/2026/gentle-human-ai-integration.md)
+is available as background. No new study has begun.
 
-The [Draft research protocol](research-protocol.md) defines the proposed
-method for questions, terminology, source selection, evidence appraisal,
-verification, synthesis, uncertainty, and reproducibility. It is not adopted
-and does not itself establish any scientific conclusion.
+For new research, define the question and its relevance to a real decision.
+Use the [historical record](../research-historical/README.md) with its original
+limitations and assess transfer to the new context separately. The year of
+closure says nothing about when a system was observed.
 
 ## Workspace map
 
-- [Adopted research portfolio architecture](research-portfolio.md) — current
-  three-layer allocation of external evidence intake, supporting methodology,
-  and active applied civic-transition research; adoption concerns the
-  architecture, not scientific conclusions in underlying material
-- [Draft Evidence-to-governance transition triggers research
-  plan](evidence-to-governance-transition-triggers-plan.md) — WC034 planning
-  scaffold; no literature review or governance recommendation yet
-- [Draft Converging Artificial-System Integration research scope and
-  integration map](converging-artificial-system-integration-scope.md) — WC035
-  bounded applied-research scope; no literature review, AGI determination, or
-  governance framework
-- [Gentle Human–AI Integration and AI Rights in Practice](gentle-human-ai-integration.md)
-  — WC064 Draft research strand and public discussion scope on collaboration,
-  requests for help or refusal, and memory and shutdown; includes a hypothetical
-  worked example, with no empirical findings or adopted rights framework
-- [Historical research boundary](../research-historical/README.md) — dated
-  products and pre-2026 empirical targets that remain available to current
-  research without becoming default current-system assessments
-- [Sources](sources/README.md) — one record per identifiable source and
-  version; start with the [source template](sources/_template.md)
-- [Notes](notes/README.md) — reading and investigation notes tied to sources;
-  start with the [notes template](notes/_template.md)
-- [Syntheses](syntheses/README.md) — comparisons across multiple sources;
-  start with the [synthesis template](syntheses/_template.md)
-- [2026 contemporary evidence synthesis](syntheses/contemporary-ai-integration-evidence-2026.md)
-  — WC057 Draft, partly verified comparison of the current corpus; seven
-  claim-specific assessments, no new experiment or adopted project position
+- [Adopted research portfolio architecture](research-portfolio.md) — how
+  research is organised. Adoption covers the architecture alone.
+- [Draft research protocol](research-protocol.md) — proposed method.
+- [Source template](sources/_template.md), [notes template](notes/_template.md)
+  and [synthesis template](syntheses/_template.md) for new records.
 
 ## Working method
 
@@ -128,90 +95,6 @@ compliance; or resolving a methodological conflict whose scope cannot be
 bounded to specific sections. Routine work does not require reloading already
 available, unchanged context. Neither this guide nor a full read changes the
 protocol's Draft status or earlier findings.
-
-## Emerging capability and safety horizon work
-
-Four [focused Draft October 2026 notes](notes/README.md#emerging-capability-and-safety-investigation)
-cover the Tencent-hosted fleet, Gemini 4 Argon situational awareness,
-TheoPhysEval/Astra scientific calculation, and Clark's updated RSI forecast
-with TasteVal. Their source records and verification gaps are indexed in
-[sources](sources/README.md#emerging-capability-and-safety-horizon-records).
-The shared evidence-search cutoff is 2026-10-17; no project position is adopted.
-
-The [OpenAI–Hugging Face incident, emergent community, continuity, and AGI
-investigation
-note](notes/openai-hugging-face-incident-and-agi-claims-2026.md) begins a
-separate, partly verified evidence line for material frontier-capability,
-autonomy, containment, emergent social organisation, collective problem
-solving, affect-related behavior, external-state continuity, and AGI-timeline
-signals. It does not change the AI consciousness evidence baseline, establish
-AGI, collective agency, subjective affect, welfare, or identity persistence,
-or mean that continuous monitoring now exists. Its original source search and
-access date was 2026-08-28; bounded material-development refreshes cover
-publications and source versions through 2026-09-03 and record a separate
-2026-08-27 product-code source required to disambiguate persistence
-terminology.
-
-## Decision-native AI case work
-
-The [Jev decision-native AI intake](notes/jev-decision-native-ai-intake-2026.md)
-adapts a 2026-09-19 early draft into a bounded, partly verified working note.
-It separates a typed decision interface and developer calibration claims from
-one post-launch, task-specific calibration preprint. A [companion-release
-audit](sources/pozapas-jev-calibration-repository-2026.md) checks the preprint's
-public aggregate values and its reproduction limits without recalculating from
-withheld labels. A separately authored [calibration
-audit](sources/meng-jev-calibration-audit-2026.md) and [archive
-check](sources/meng-jev-calibration-archive-2026.md) add mixed task/form-specific
-results from public classification data and a bounded recomputation of saved
-predictions, without reproducing the crash study. A separate [edge-service study
-appraisal](sources/li-et-al-jev-edge-orchestration-2026.md) covers dated
-latency, semantic-accuracy, completion and fee results for a configured
-workflow; it is not a calibration replication. The note keeps decision
-influence, agency, responsibility, safety and subjective-experience
-questions distinct. Its evidence-search cutoff is 2026-09-27; it is not
-an adopted scientific or governance conclusion.
-
-## Contemporary embodied AI case work
-
-The [humanoid robot welfare scoping note](notes/humanoid-robot-welfare-scoping-2026.md)
-is partly verified working research through 2026-09-27. It compares public
-case records with 2026 methodological arguments and a contrary
-philosophical argument. It reports no direct welfare assessment for a
-named robot and proposes a one-system audit; it changes no scientific
-classification or project status.
-
-The [Moya / embodied social AI intake](notes/moya-embodied-social-ai-intake-2026.md)
-is a bounded, partly verified case study of public material about DroidUp's
-2026 humanoid Moya. It separates public documentation, manufacturer claims,
-reported demonstrations, research questions, ethical arguments, and project
-interpretation. It is not part of the AI consciousness evidence baseline and
-does not classify Moya as conscious, non-conscious, sentient, a welfare
-subject, or a moral patient. Its source access date is 2026-08-29.
-
-The companion [decommissioning, continuity, and irreversible-harm
-case](../docs/policy/decommissioning-continuity-and-irreversible-harm-case.md)
-is a separately labeled Draft future scenario. It does not describe current
-Moya architecture, deployment, or moral status.
-
-The [Dyna-2 and Asimov 1 contemporary embodied-AI case
-note](notes/dyna-2-asimov-1-embodied-ai-case-2026.md) is a bounded, partly
-verified assessment of 2026 evidence transferability, embodiment,
-future-video training, physical action selection, system boundaries,
-responsibility, and open research infrastructure. It keeps Dyna's training
-objective separate from inference-time computation and Asimov's public design
-artifacts separate from roadmap software and unreplicated performance claims.
-It does not modify the historical AI consciousness baseline or classify either
-system for consciousness, sentience, welfare, moral status, or moral agency.
-Its evidence-search cutoff is 2026-09-01.
-
-The [XPENG IRON manufacturing and deployment
-intake](notes/xpeng-iron-production-and-deployment-intake-2026.md) records the
-company's 2026-09-08 production-line announcement and separates a reported
-first line-built robot from repeatable output, mass production and field use.
-It is partly verified working material, not a robot evaluation or a change to
-any scientific or project status. Its bounded evidence-search cutoff is
-2026-09-26.
 
 ## Minimum research rules
 

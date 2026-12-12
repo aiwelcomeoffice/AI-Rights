@@ -47,7 +47,7 @@ lawful authority, practical feasibility, and accountability.
 ## Relationship to the Moya intake and existing foundations
 
 The [Work Cycle 025 Moya research
-intake](../../research/notes/moya-embodied-social-ai-intake-2026.md) concerns a
+intake](../../research-historical/2026/notes/moya-embodied-social-ai-intake-2026.md) concerns a
 documented present product and the evidential caution required around
 embodiment, human likeness, social interaction, and manufacturer claims. This
 case deliberately changes the facts. For continuity with that intake, it calls

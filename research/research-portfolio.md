@@ -220,7 +220,7 @@ legal, rights, responsibility, protection, or policy conclusion.
 ## First applied research cycle — Draft plan opened
 
 **Cycle:** [Evidence-to-governance transition
-triggers](evidence-to-governance-transition-triggers-plan.md)
+triggers](../research-historical/2026/evidence-to-governance-transition-triggers-plan.md)
 
 **Core question:** What kinds and strengths of evidence or system change
 should trigger:

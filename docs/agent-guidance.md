@@ -231,6 +231,9 @@ Use the current [research workspace](../research/README.md) and identify the
 version of the [Draft protocol](../research/research-protocol.md) used. Preserve
 historical research with its original terminology, methods, status, and dates.
 Changes to current instructions do not silently re-appraise earlier studies.
+[WC069](backlog.md#work-cycle-069--2026-research-closure-and-2027-priorities)
+closed all 2026 research. Treat [archived](../research-historical/README.md)
+follow-ups as historical and record any new work separately.
 
 Respect `Scaffold`, `Draft`, `Proposed`, `Accepted/Adopted`, `Superseded`, and
 `Historical`. If evidence or method challenges an accepted position, preserve

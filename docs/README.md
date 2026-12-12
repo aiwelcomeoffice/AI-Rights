@@ -9,7 +9,10 @@ how we can treat one another with care as AI systems change. You do not need
 technical expertise or a settled view about AI to begin.
 
 This directory contains reviewed or reviewable project documents. It is
-separate from the working material in [`research/`](../research/README.md).
+separate from the [research workspace](../research/README.md). See the
+[2027 priorities](backlog.md#2027-priorities) for the next year and the
+[historical record](../research-historical/README.md) for all research
+through the close of 2026.
 
 ## Map
 
@@ -92,6 +95,9 @@ Every substantive document should state one of these statuses near the top:
   owner-record link.
 - **Superseded** — retained for history and linked to its replacement and
   relevant backlog entry.
+
+**Historical** identifies a dated record. Archiving preserves the document's
+own status and any outstanding reviews.
 
 No document becomes **Adopted** merely by being committed to the repository.
 Proposals, owner resolutions, and material revisions are recorded in dated

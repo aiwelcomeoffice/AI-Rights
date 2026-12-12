@@ -2,15 +2,15 @@
 
 **Status: Draft — proposed website content under review; not adopted**
 
-- **Last page update:** 2026-09-03
+- **Last page update:** 2026-12-12
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 - **Review:** Disa supplied the WC024 minimum solidarity direction; internal
-  AI-assisted drafting and consistency review followed; Disa has reviewed the
-  exact page wording; no external independent human or separately
-  commissioned independent AI review
+  AI-assisted drafting and consistency review followed; Disa reviewed the
+  earlier wording. The WC069 update awaits review. No external independent
+  human or separately commissioned independent AI review
 - **Source relationship:** Summarizes Draft jurisdiction-neutral policy
-  analysis, current partly verified working research, and a narrower preserved
+  analysis, archived partly verified research, and a narrower preserved
   historical evidence package
 - **Evidence boundary:** Scientific findings retain their source-specific
   system, configuration, method, date, verification, and transferability
@@ -38,7 +38,7 @@ classification of any current system.
 
 ## The scientific and system boundary
 
-The [current research workspace](../../../research/README.md) investigates
+The [2026 research archive](../../../research-historical/2026/README.md) covers
 defined models, agents, robots, communities, and composite systems across
 distinct cognitive, agentic, affective, social, collective, continuity,
 welfare, responsibility, and moral-relevance questions. Evidence for one does
@@ -60,7 +60,7 @@ defined system, version, configuration, context, target property, method, and
 date. A material change calls for reassessment, not an automatic moral or
 legal reclassification.
 
-The [Research page](research.md) explains current research, the historical
+The [Research page](research.md) explains the historical research
 boundary, WC040's bounded findings, and remaining review limits.
 
 ## Seven recommendations

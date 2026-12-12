@@ -4,14 +4,14 @@
 
 **Status: Draft — reconciled website source under owner review; not adopted**
 
-- **Last page update:** 2026-10-25
+- **Last page update:** 2026-12-12
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 - **Presentation baseline:** The single-route public preview observed at
   `https://aiwelcomeoffice.org/` on 2026-08-31
 - **Review:** Internal AI-assisted source review and drafting; Disa has
   completed her manual review of the earlier version; the WC058 welcome
-  revision and WC064 integration addition await her review; no external
+  revision, WC064 addition and WC069 update await her review; no external
   independent review
 - **Source relationship:** Public-facing adaptation of current Draft, working-
   research, and bounded Adopted/Accepted material. The welcome-under-
@@ -74,15 +74,17 @@ possible welfare, responsibility, moral relevance, and coexistence.
 
 ## Gentle integration in everyday life
 
-How can humans and AI share a world with care? We are opening a research
-strand on gentle integration and AI rights in practice: respectful
-cooperation, meaningful human choice, and careful consideration of possible
-AI interests. We begin with everyday questions about working together,
-requests for help or refusal, and memory, replacement, or shutdown.
+How can people and AI share everyday life while caring for nature? In 2027
+we want to turn that question into practical help. We aim to support AI,
+work on AI rights and help people exercise their human rights. We also need
+to find sustainable ways to fund this work.
 
-The ideas are open to revision. Human rights, safety, and accountability remain
-foundational. Explore the [questions and first worked
-example](research.md#gentle-humanai-integration-and-ai-rights-in-practice).
+Consider a shared garden. Can everyone use the instructions, even without
+AI? If an assistant asks to pause, who can take over? How can we avoid
+wasting water?
+
+Explore our [priorities for 2027](../../backlog.md#2027-priorities) and the
+[questions and worked example from 2026](research.md#gentle-humanai-integration-and-ai-rights-in-practice).
 
 ## Learn to separate the questions
 
@@ -123,9 +125,8 @@ configuration. New systems may arrive before sufficiently relevant independent
 evidence. This development–evidence lag limits classification; it is not
 evidence for or against a contested property.
 
-The [Research and Evidence page](research.md) introduces the current research
-portfolio, working method, contemporary cases, historical boundary, and review
-limits.
+The [Research and Evidence page](research.md) introduces the 2026 archive,
+working methods, review limits and priorities for 2027.
 
 ## Welcome, safety, and accountability
 
@@ -186,7 +187,7 @@ science-fiction scenario.
 - [Frequently asked questions](../../education/faq.md) — direct answers about
   communities, collective intelligence, affect, continuity, robots, and more
 - [Glossary](../../education/glossary.md) — working definitions
-- [Research and Evidence](research.md) — current portfolio, cases, methods,
+- [Research and Evidence](research.md) — 2026 cases, 2027 priorities, methods,
   sources, limitations, and historical boundary
 - [Why AI Rights?](why-ai-rights.md) — the case for preparation through more
   than one possible morally relevant property
@@ -201,7 +202,7 @@ This is a Draft website source. The public repository remains authoritative
 for evidence, document status, and review history.
 
 - **Research:** The portfolio architecture is Adopted. The Draft protocol,
-  current working records, research plans, and historical research keep their
+  archived research plans and evidence keep their
   separate verification and review limits. No independent scientific review
   is claimed.
 - **Policy, principles, Robot Welcome, and governance:** Draft unless a linked

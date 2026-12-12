@@ -2,18 +2,18 @@
 
 **Status: Draft — proposed website content under review; not adopted**
 
-- **Last page update:** 2026-09-28
+- **Last page update:** 2026-12-12
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 - **Review:** Project-owner and internal AI-assisted review only; Disa has
   completed her final manual review of the earlier version; the WC058 welcome
-  revision awaits her review; no independent
+  revision and WC069 source clarification await her review; no independent
   robotics, safety, accessibility, legal, standards, cybersecurity, privacy,
   environmental, or human-factors review
 - **Source relationship:** WC041 systems-first public adaptation of the Draft
   [Robot Welcome & Physical Coexistence
   foundation](../../robot-welcome/README.md), preserving its WC037 safety and
-  accessibility scope while aligning with current research, Draft Core
+  accessibility scope while aligning with 2026 research, Draft Core
   Principle 10, and related education and policy material
 - **Readiness:** Conceptual only; not an engineering specification, product
   programme, prototype, compatibility claim, safety certification, standard,

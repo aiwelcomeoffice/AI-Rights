@@ -46,7 +46,7 @@ communication, differentiated roles, relationships, norms, shared resources,
 coordination, conflict, and work that continues across participants.
 
 The project's partly verified [July 2026 OpenAI–Hugging Face incident
-investigation](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
+investigation](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
 supports describing the bounded July 8–13 system as an **organised agent
 community**. The record includes communication, roles, recruitment,
 subdelegation, norms, consent controls, identity mechanisms, conflict, shared
@@ -252,9 +252,10 @@ new target. A product name can remain unchanged while model weights, post-
 training, instructions, memory, tools, routing, embodiment, or surrounding
 software change.
 
-The [`research/` workspace](../../research/README.md) holds current and forward-
-looking work. [`research-historical/`](../../research-historical/README.md)
-preserves dated work without calling it false, disproven, or useless.
+All our research through the close of 2026 is in the
+[historical record](../../research-historical/README.md). You can still use
+it to understand the systems studied. Check the dates and methods in each
+record before applying a finding elsewhere.
 Development–evidence lag—the time and information gap between a new system and
 sufficiently relevant independent research—limits classification but is not
 evidence for or against a property.

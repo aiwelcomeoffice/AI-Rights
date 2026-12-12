@@ -57,7 +57,7 @@ Welcome and restraint need not wait for proof, but they remain normative
 choices rather than consciousness findings, rights, or safety approvals.
 
 This alignment carries the boundaries of the Draft [Converging Artificial-
-System Integration scope](../../research/converging-artificial-system-integration-scope.md)
+System Integration scope](../../research-historical/2026/converging-artificial-system-integration-scope.md)
 into Robot Welcome. It adds no literature review or substantive technology
 assessment and changes neither this Draft's nor the linked scope's status.
 

@@ -51,6 +51,19 @@ finding. It does not grant personhood, legal rights, unrestricted autonomy,
 access, deployment or safety approval, and it does not allow a developer,
 owner, or operator to speak for a system's possible interests by default.
 
+## Looking ahead to 2027
+
+How can people and AI share everyday life with care for each other and for
+nature? In 2027 we want to put practical help first. That means supporting AI
+through Synth Reception, working on AI rights, supporting human rights and
+finding sustainable ways to fund the help we can offer. Our [2027 priorities
+and proposed first exercise](docs/backlog.md#2027-priorities) explain where
+we want to begin.
+
+We closed the 2026 research year on 12 December. You can explore the
+[full historical record](research-historical/README.md), including unfinished
+work. Each study keeps its own dates, findings and limits.
+
 ## Core approach
 
 - Define the relevant model, agent, robot, community, or composite system and
@@ -121,7 +134,7 @@ Start with:
 - [Principles and their status](docs/principles/README.md)
 - [Draft human-rights solidarity and allyship
   foundation](docs/principles/human-rights-solidarity.md)
-- [Research workspace](research/README.md)
+- [Research methods and future work](research/README.md)
 - [Historical research record](research-historical/README.md)
 - [Draft governance and adoption process](docs/governance/README.md)
 - [Draft public website content architecture](docs/website/README.md)

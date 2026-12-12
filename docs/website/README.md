@@ -3,24 +3,24 @@
 **Status: Draft**
 
 - **Date prepared:** 2026-08-23
-- **Last substantive update:** 2026-09-28
+- **Last substantive update:** 2026-12-12
 - **Scope:** First-visit experience architecture, source mapping, historical
   route analysis, page safeguards, and eleven website source Drafts; no
   implementation or publication decision
-- **Authority:** Earlier material reviewed by Disa; WC058 additions await
+- **Authority:** Earlier material reviewed by Disa; WC058 and WC069 revisions await
   owner review; not adopted
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 - **Review:** Internal AI-assisted drafting and consistency review; Disa has
-  completed her final manual review of the earlier material; WC058 additions
+  completed her final manual review of the earlier material; WC058 and WC069 revisions
   await her review; no external independent human or
   separately commissioned independent AI review
 
 This directory prepares a future AI Welcome Office website for its **AI Rights
 & Welcome** project. AI Welcome Office is the primary organisation and
 publisher; AI Rights & Welcome remains the project. It defines how readers
-should move among accessible systems-first explanations, current and
-historical research, proposed principles, policy analysis, governance, and
+should move among accessible systems-first explanations, research methods and
+historical evidence, proposed principles, policy analysis, governance, and
 responsible robotics without giving any website page more authority than its
 sources.
 
@@ -80,9 +80,8 @@ await owner review and do not record a live-site update.
 - [Why AI Rights? Draft](pages/why-ai-rights.md) — case for preparation through
   several potentially relevant properties and relationships, without treating
   evidence as an automatic normative or legal conclusion
-- [Research Draft](pages/research.md) — current research portfolio, system
-  boundaries, working methods, contemporary cases, historical boundary, and
-  review-limit orientation
+- [Research Draft](pages/research.md) — 2026 archive, research methods, system
+  boundaries, review limits and [2027 priorities](../backlog.md#2027-priorities)
 - [Policy Draft](pages/policy.md) — jurisdiction-neutral preparedness overview
 - [Principles Draft](pages/principles.md) — proposed ethical commitments and
   boundaries
@@ -154,9 +153,9 @@ Scaffold status and actual review limits remain visible.
 The following documents are authoritative depth sources but are too technical,
 long, or procedurally detailed to serve most visitors without orientation:
 
-- the [current research workspace](../../research/README.md), its [source-
-  record collection](../../research/sources/README.md), and its [research-note
-  collection](../../research/notes/README.md);
+- the [current research workspace](../../research/README.md), the archived [source-
+  record collection](../../research-historical/2026/sources/README.md), and its [research-note
+  collection](../../research-historical/2026/notes/README.md);
 - the historical [working AI Consciousness Evidence
   Baseline](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md)
   and its [research
@@ -169,7 +168,7 @@ long, or procedurally detailed to serve most visitors without orientation:
   question](../backlog.md#owner-decisions-needed).
 
 Website summaries must lead readers to these records for methods, evidence,
-limitations, proposals, and unresolved questions. Current research records
+limitations, proposals, and unresolved questions. Archived records
 must retain their own verification, system, configuration, date, evidence-
 lineage, and transferability limits. The historical consciousness synthesis
 must always be described as partly verified, AI-assisted, non-systematic, and
@@ -212,7 +211,7 @@ set of subtly different claims.
 The repository is organized by document type; visitors need transitions by
 question. In particular, the website must explain:
 
-- **Learn to research:** accessible definitions lead to current research
+- **Learn to research:** accessible definitions lead to archived research
   records, methods, cases, historical evidence, and their limitations;
 - **Research to principles:** evidence constrains but does not by itself
   decide the project's normative proposals;

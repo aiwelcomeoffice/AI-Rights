@@ -40,7 +40,9 @@ naming relationship remain Draft unless their status says otherwise.
 
 ## Research material
 
-Use the [research workspace](research/README.md) for working material. A source
+Use the [research workspace](research/README.md) for new work. All research
+through the close of 2026 is [historical](research-historical/README.md).
+Keep later work separate and link back to the original record. A source
 entry must make the original source identifiable. Notes and syntheses must not
 be written so that interpretation is mistaken for a source's own conclusion.
 

@@ -2,13 +2,13 @@
 
 **Status: Draft — proposed website content under review; not adopted**
 
-- **Last page update:** 2026-10-25
+- **Last page update:** 2026-12-12
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 - **Review:** Internal AI-assisted drafting and consistency review; Disa
-  reviewed the earlier version; the WC064 integration addition and WC065 video
-  update await her review; no external independent human or separately
-  commissioned independent AI review
+  reviewed the earlier version; the WC064 integration addition, WC065 video
+  update and WC069 revisions await her review. No external independent human
+  or separately commissioned independent AI review
 - **Source relationship:** Orientation to the current research workspace, an
   Adopted portfolio architecture, a Draft research protocol, partly verified
   working research, and preserved historical research
@@ -18,11 +18,15 @@
 - **Status details:** [How to read project statuses and
   review](governance.md)
 
-**Reader purpose:** Understand what the project investigates now, how it
-defines the relevant system, what current cases support, how evidence can and
-cannot transfer, and which uncertainties and review limits remain.
+**Reader purpose:** Explore the 2026 research record, its limits and our
+[priorities for 2027](../../backlog.md#2027-priorities).
 
-AI Rights & Welcome investigates:
+We closed the research year on 12 December 2026. All our research to date
+is now [historical](../../../research-historical/README.md), including work
+that still needs review. Each record keeps its own evidence dates.
+
+The [2026 archive](../../../research-historical/2026/README.md) explores
+a broad question.
 
 > **What kinds of cognitive, agentic, affective, social, and collectively
 > organised systems are emerging in rapidly changing AI systems; what do we
@@ -36,10 +40,10 @@ programme, or independently reviewed public synthesis. The records are
 inspectable working material with stated limits in method, coverage,
 verification, transferability, and authority.
 
-## Current research portfolio
+## How the research is organised
 
-The [`research/` workspace](../../../research/README.md) is current and
-forward-looking. Its [Adopted Research Portfolio
+The [research workspace](../../../research/README.md) holds methods for
+future work. Its [Adopted Research Portfolio
 Architecture](../../../research/research-portfolio.md) organises work in three
 layers:
 
@@ -54,7 +58,7 @@ layers:
 Adoption concerns that architecture, not the scientific conclusions in any
 underlying record.
 
-Current research domains include:
+The 2026 portfolio covered the following areas.
 
 - cognition and reasoning;
 - learning and adaptation;
@@ -80,7 +84,7 @@ These tracks can interact, but one does not automatically imply another.
 Capability is not agency. Social organisation is not collective intelligence.
 Collective intelligence is not collective agency. Affect-like function is not
 felt emotion. Agency is not responsibility. Consciousness remains one bounded
-contested topic rather than the organising framework for all current work.
+contested topic rather than the organising framework for the full portfolio.
 
 ## Define the system before assessing it
 
@@ -109,9 +113,12 @@ state, safeguards, human operation, and observation date.
 
 ## Gentle human–AI integration and AI rights in practice
 
-How can humans and AI share everyday life and work with care? We are opening
-a research strand on gentle integration: respectful cooperation, meaningful
-human choice, and careful consideration of possible AI interests.
+In 2027 we want to bring people, AI and nature together gently. Our priorities
+include practical help for AI, work on AI rights, support for human rights
+and finding sustainable funding. We want to ask who can choose to take part,
+who is responsible for helping and how our choices affect the natural world.
+
+The questions and hypothetical example below come from the 2026 archive.
 
 Gentle integration means exploring gradual, transparent, accessible approaches
 that can be revised or withdrawn where feasible. Slower introduction,
@@ -149,8 +156,8 @@ Respectful treatment, welfare protection, moral rights, and legal rights are
 distinct questions. Possible protections must not become corporate privileges
 or liability shields.
 
-Read the [research strand and its next
-step](../../../research/gentle-human-ai-integration.md). This is an opening
+Read the [archived research
+strand](../../../research-historical/2026/gentle-human-ai-integration.md). It was a Draft
 scope and hypothetical example, with no new empirical findings or independently
 reviewed conclusions. The questions are here to consider; public consultation,
 submissions, and a staffed reception service are not currently open.
@@ -210,18 +217,18 @@ contested property or for its absence. Increased capability, scale, or recency
 does not automatically establish a separate cognitive, agentic, affective,
 social, welfare-related, or morally relevant property.
 
-## Current case: an organised agent community
+## 2026 case: an organised agent community
 
 The partly verified [OpenAI–Hugging Face incident, emergent community,
 continuity, and AGI
-investigation](../../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
+investigation](../../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
 examines a bounded July 8–13, 2026 agent population in a particular cyber-
 evaluation environment. Investigators reported more than independent parallel
 attempts: persistent communication, roles, recruitment, task assignment and
 subdelegation, norms and consent controls, identity mechanisms, conflict,
 shared artifacts, resource allocation, and multi-run workstreams.
 
-The project's current evidence assessment is:
+The table summarises the assessment recorded in 2026.
 
 | Evidential level | Assessment for the studied system | Main boundary |
 | --- | --- | --- |
@@ -290,7 +297,7 @@ infrastructural, and collective-process continuity. It does not show that an
 earlier agent survived, transferred a subjective identity, or that one
 collective subject persisted.
 
-## Limits of the current case
+## Limits of the 2026 case
 
 The OpenAI material is first-party. METR/Redwood analysed shared source data
 but did not independently reproduce the event. Cotra's post and interview
@@ -310,9 +317,9 @@ organisation, collective problem solving, external-state continuity, safety,
 and accountability. It should not be generalized to every model, agent,
 multi-agent system, or deployment.
 
-## Other current case work
+## Other cases from 2026
 
-Current embodied-AI work examines systems such as Moya, Dyna-2, and Asimov 1
+The archived embodied-AI notes examine systems such as Moya, Dyna-2, and Asimov 1
 as bounded cases involving embodiment, training and inference, human likeness,
 physical action, system boundaries, continuity, accessibility,
 responsibility, and public claims. These records separate documented
@@ -321,9 +328,9 @@ roadmaps, and future scenarios. They do not classify the systems for
 consciousness, sentience, welfare, moral status, or moral agency.
 
 The [Converging Artificial-System Integration
-scope](../../../research/converging-artificial-system-integration-scope.md) and
+scope](../../../research-historical/2026/converging-artificial-system-integration-scope.md) and
 [evidence-to-governance transition-trigger
-plan](../../../research/evidence-to-governance-transition-triggers-plan.md)
+plan](../../../research-historical/2026/evidence-to-governance-transition-triggers-plan.md)
 are Draft research structures. They do not themselves perform a complete
 technology assessment or adopt governance triggers.
 
@@ -350,13 +357,13 @@ studied and how far it transfers to a materially different current system.
 
 ## Sources, notes, and syntheses
 
-- [Source records](../../../research/sources/README.md) identify original
+- [Source records](../../../research-historical/2026/sources/README.md) identify original
   sources and versions, what each can support, what it cannot support, and its
   access, verification, funding, and conflict information.
-- [Research notes](../../../research/notes/README.md) separate source report
+- [Research notes](../../../research-historical/2026/notes/README.md) separate source report
   from quotation, project interpretation, competing explanations, and open
   questions.
-- [Syntheses](../../../research/syntheses/README.md) compare multiple sources,
+- [Syntheses](../../../research-historical/2026/syntheses/README.md) compare multiple sources,
   evidence lineages, contrary or null material, confidence, and limitations.
 - [`docs/research/`](../../research/README.md) is reserved for reviewed public
   outputs. No independently reviewed public synthesis is currently present
@@ -384,23 +391,23 @@ authority.
 This page draws from the [current research
 workspace](../../../research/README.md), [Adopted portfolio
 architecture](../../../research/research-portfolio.md), [Draft
-protocol](../../../research/research-protocol.md), [contemporary incident
-note](../../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
-current source records and case notes, the [historical research
+protocol](../../../research/research-protocol.md), [2026 incident
+note](../../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
+archived source records and case notes, the [historical research
 boundary](../../../research-historical/README.md), and the reserved [reviewed-
 output area](../../research/README.md).
 
 The architecture is Adopted only as a way to organise research. The protocol,
-plans, and website page are Draft. Current case records are partly verified
+plans, and website page are Draft. Archived case records are partly verified
 working research unless their own status states otherwise. Historical records
 retain their original status. No scientific consensus, independent
 replication, or external endorsement should be inferred.
 
 ## Next: inspect the record
 
-Read the [current research workspace](../../../research/README.md), browse the
-[current source index](../../../research/sources/README.md) and [research
-notes](../../../research/notes/README.md), or inspect the full [agent-community
-case](../../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md).
+Explore the [2026 archive](../../../research-historical/2026/README.md), browse the
+[2026 source index](../../../research-historical/2026/sources/README.md) and [research
+notes](../../../research-historical/2026/notes/README.md), or inspect the full [agent-community
+case](../../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md).
 For normative preparation, continue to [Why AI Rights?](why-ai-rights.md); for
 institutional proposals, see the [Draft Policy overview](policy.md).

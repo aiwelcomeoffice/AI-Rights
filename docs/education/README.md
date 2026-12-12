@@ -2,7 +2,7 @@
 
 **Status: Draft**
 
-- **Last substantive update:** 2026-09-28
+- **Last substantive update:** 2026-12-12
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 
@@ -13,8 +13,9 @@ disagreement belong here.
 
 These proposed public explanations introduce the project's current empirical
 research framework. Disa reviewed the earlier education set as project owner;
-the WC058 welcome revisions await her review. The pages remain Draft and are
-not adopted scientific findings, ethical positions, legal conclusions, or policy.
+the WC058 welcome and WC069 archive revisions await her review. The pages
+remain Draft and are not adopted scientific findings, ethical positions, legal
+conclusions, or policy.
 
 The starting question is:
 
@@ -74,8 +75,8 @@ and dated working research. They add no independent scientific finding and do
 not give any source more authority than its own status allows.
 
 The [OpenAI–Hugging Face incident, emergent community, continuity, and AGI
-investigation](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
-is used as a bounded contemporary example. Its public evidence supports a
+investigation](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
+is used as a bounded 2026 example. Its public evidence supports a
 functional description of an organised agent community, and gives moderate
 support to collective problem solving and an operational collective-
 intelligence interpretation. Unified collective agency remains unresolved.
@@ -86,10 +87,10 @@ is partly verified, not independently reviewed, and not adopted.
 
 ## Current and historical research
 
-The [`research/` workspace](../../research/README.md) contains current and
-forward-looking work. [`research-historical/`](../../research-historical/README.md)
-preserves dated research products and their original statuses, methods, and
-limitations. Historical does not mean false, disproven, obsolete, or useless.
+The [research workspace](../../research/README.md) holds methods for new work.
+All research through 12 December 2026 is now [historical](../../research-historical/README.md),
+including the [2026 case studies](../../research-historical/2026/notes/README.md).
+Each record keeps its original status, method and limitations.
 An older result may remain valid for the system studied while transferring
 weakly—or not at all—to a materially different system.
 

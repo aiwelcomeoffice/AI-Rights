@@ -6,7 +6,18 @@ under [Work Cycle 036](../docs/backlog.md#work-cycle-036--historical-research-bo
 That directory-level decision does not adopt, reject, verify, or change the
 status of any research product stored here.
 
+## Research year closed
+
+On 12 December 2026, [Disa closed all research to date](../docs/backlog.md#work-cycle-069--2026-research-closure-and-2027-priorities).
+The [2026 archive](2026/README.md) includes work on systems studied in 2026
+as well as plans, unfinished investigations and conceptual work. The
+existing baseline remains a separate package below. A project year can close
+while questions and reviews remain unresolved.
+
 ## Operative historical cutoff
+
+The WC036 rule below concerns empirical applicability. The year-end archive
+covers the entire body of work regardless of the age of its targets.
 
 **Historical for current-system applicability:** empirical AI evidence,
 studied systems, observed deployments, or concrete system events whose
@@ -57,6 +68,8 @@ obsolete merely because one synthesis using it is preserved here.
 
 ## Historical packages
 
+- [2026 research archive](2026/README.md) — plans, source records, notes
+  and the cross-source synthesis from the former workspace.
 - [AI Consciousness Baseline 2026](ai-consciousness-baseline-2026/README.md) —
   dated working synthesis and research plan; their original scientific
   conclusions, statuses, evidence-search cutoff, limitations, and review

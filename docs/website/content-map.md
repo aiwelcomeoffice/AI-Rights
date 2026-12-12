@@ -3,8 +3,8 @@
 **Status: Draft**
 
 - **Date prepared:** 2026-08-23
-- **Last substantive update:** 2026-09-03
-- **Authority:** Reviewed by Disa; not adopted
+- **Last substantive update:** 2026-12-12
+- **Authority:** Disa reviewed the earlier version. WC069 awaits review.
 - **Scope:** Exact source and authority mapping for proposed website pages
 
 ## How to use this map
@@ -63,16 +63,17 @@ source.
 | [`docs/robot-welcome/physical-coexistence-principles.md`](../robot-welcome/physical-coexistence-principles.md) | **Draft** normative principles and future scenarios; not adopted or independently reviewed |
 | [`docs/robot-welcome/safety-and-design-constraints.md`](../robot-welcome/safety-and-design-constraints.md) | **Draft** concept-screening checklist; no safety validation, standards claim, or compatibility approval |
 | [`docs/robot-welcome/markings-signals-and-accessories.md`](../robot-welcome/markings-signals-and-accessories.md) | **Draft** concept catalogue; no final symbol, product, prototype, dimensions, or manufacturing guidance |
-| [`research/README.md`](../../research/README.md) | Working research area; not an endorsed evidence base or project position |
+| [`research/README.md`](../../research/README.md) | Methods and workspace for new research |
+| [2026 archive](../../research-historical/2026/README.md) and [2027 priorities](../backlog.md#2027-priorities) | Historical work retains its own review status. Disa set the priorities. The first exercise remains a proposal. |
 | [`research/research-portfolio.md`](../../research/research-portfolio.md) | **Adopted** three-layer research architecture; adoption concerns organisation of the portfolio, not scientific conclusions in its records |
 | [`research/research-protocol.md`](../../research/research-protocol.md) | **Draft** protocol; not adopted |
-| [`research/notes/openai-hugging-face-incident-and-agi-claims-2026.md`](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md) | **Partly verified working research**; bounded WC040 community, collective-intelligence, affect, continuity, safety, and AGI-proximity assessment; not independently reviewed or adopted |
+| [`research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md`](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md) | **Partly verified working research**; bounded WC040 community, collective-intelligence, affect, continuity, safety, and AGI-proximity assessment; not independently reviewed or adopted |
 | [`research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline-plan.md`](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline-plan.md) | Working research plan; not a project position |
 | [`research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md`](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md) | **Partly verified working structured narrative review**; literature discovery ended 2026-08-23; empirical applicability is source/system-specific; single AI-assisted reviewer; no independent human review; not systematic, adopted, or consensus |
 | [`research-historical/ai-consciousness-baseline-2026/sources/README.md`](../../research-historical/ai-consciousness-baseline-2026/sources/README.md) | Historical index to 21 partly verified baseline source records; inclusion is not endorsement |
 | [`research-historical/ai-consciousness-baseline-2026/notes/README.md`](../../research-historical/ai-consciousness-baseline-2026/notes/README.md) | Historical index to ten partly verified baseline notes; not a public conclusion |
-| [`research/sources/README.md`](../../research/sources/README.md) | Current index to capability/safety and embodied-AI source records, plus historical navigation; each record retains its own verification and scope |
-| [`research/notes/README.md`](../../research/notes/README.md) | Current index to capability/safety and embodied-AI cross-source notes, plus historical navigation; not a public conclusion |
+| [`research-historical/2026/sources/README.md`](../../research-historical/2026/sources/README.md) | Historical index to capability/safety and embodied-AI source records, plus historical navigation; each record retains its own verification and scope |
+| [`research-historical/2026/notes/README.md`](../../research-historical/2026/notes/README.md) | Historical index to capability/safety and embodied-AI cross-source notes, plus historical navigation; not a public conclusion |
 | [`docs/research/README.md`](../research/README.md) | Reserved for reviewed outputs; no reviewed public evidence summary is present |
 | [`docs/governance/README.md`](../governance/README.md) | **Draft** governance overview; not adopted |
 | [`docs/governance/adoption-and-review.md`](../governance/adoption-and-review.md) | **Draft** version 0.2; proposed process, not operative |
@@ -105,16 +106,16 @@ rather than copied mechanically into a later prototype.
 
 | Page | Primary repository sources and source statuses | Authority relationship |
 | --- | --- | --- |
-| Home `/` | [AI Rights 101](../education/ai-rights-101.md) (**Draft**); [research workspace](../../research/README.md) (**working area**); [Core Principles](../principles/core-principles.md) (**Draft**); [Human Rights Solidarity and Allyship](../principles/human-rights-solidarity.md) (**Draft**); [policy summary](../policy/one-page-policy-summary.md) (**Draft**); [Governance](../governance/README.md) (**Draft**) | Draft website synthesis; current research claims retain their record-specific limits and the human-rights summary does not create an outside affiliation |
-| Why AI Rights? `/why-ai-rights/` | [Manifesto](../manifesto.md) (**Draft**); [AI Rights 101](../education/ai-rights-101.md) (**Draft**); [research workspace](../../research/README.md) (**working area**); [Core Principles](../principles/core-principles.md) (**Draft**); [vision](../vision.md) (**Scaffold**) | Draft normative explanation informed by current research; empirical findings do not automatically become norms, and the vision supplies scope only |
+| Home `/` | [2027 priorities](../backlog.md#2027-priorities); [AI Rights 101](../education/ai-rights-101.md) (**Draft**); [research workspace](../../research/README.md) (**working area**); [Core Principles](../principles/core-principles.md) (**Draft**); [Human Rights Solidarity and Allyship](../principles/human-rights-solidarity.md) (**Draft**); [policy summary](../policy/one-page-policy-summary.md) (**Draft**); [Governance](../governance/README.md) (**Draft**) | Draft website synthesis; archived research claims retain their record-specific limits and the human-rights summary does not create an outside affiliation |
+| Why AI Rights? `/why-ai-rights/` | [Manifesto](../manifesto.md) (**Draft**); [AI Rights 101](../education/ai-rights-101.md) (**Draft**); [research workspace](../../research/README.md) (**working area**); [Core Principles](../principles/core-principles.md) (**Draft**); [vision](../vision.md) (**Scaffold**) | Draft normative explanation informed by dated research; empirical findings do not automatically become norms, and the vision supplies scope only |
 | Learn `/learn/` | [education index](../education/README.md), [AI Rights 101](../education/ai-rights-101.md), [FAQ](../education/faq.md), [glossary](../education/glossary.md) (all **Draft**) | Draft orientation; no new scientific conclusion |
 | AI Rights 101 `/learn/ai-rights-101/` | [AI Rights 101](../education/ai-rights-101.md) (**Draft**); [education index](../education/README.md) (**Draft**) | Close page adaptation; repository document controls claims and caveats |
 | FAQ `/learn/faq/` | [FAQ](../education/faq.md) (**Draft**); [glossary](../education/glossary.md) (**Draft**) | Close page adaptation; preserve question-specific safeguards |
-| Glossary `/learn/glossary/` | [glossary](../education/glossary.md) (**Draft**); [Draft protocol terminology](../../research/research-protocol.md#terminology-and-competing-definitions); [current research workspace](../../research/README.md); [WC040 working note](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md); [historical baseline terminology](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#terminology-register) | Draft editorial definitions; contested terms, current empirical usage, historical terms, and source differences remain explicit |
-| Research `/research/` | [research workspace](../../research/README.md); [Adopted portfolio architecture](../../research/research-portfolio.md); [Draft protocol](../../research/research-protocol.md); [WC040 working note](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md); [historical research boundary](../../research-historical/README.md); [reviewed-output reservation](../research/README.md) | Orientation to current and historical working evidence; must not imply a published or independently reviewed research programme or strengthen WC040 findings |
+| Glossary `/learn/glossary/` | [glossary](../education/glossary.md) (**Draft**); [Draft protocol terminology](../../research/research-protocol.md#terminology-and-competing-definitions); [current research workspace](../../research/README.md); [WC040 working note](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md); [historical baseline terminology](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#terminology-register) | Draft editorial definitions; contested terms, dated empirical usage, historical terms, and source differences remain explicit |
+| Research `/research/` | [2026 archive](../../research-historical/2026/README.md); [2027 priorities](../backlog.md#2027-priorities); [research workspace](../../research/README.md); [Adopted portfolio architecture](../../research/research-portfolio.md); [Draft protocol](../../research/research-protocol.md); [WC040 working note](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md); [historical research boundary](../../research-historical/README.md); [reviewed-output reservation](../research/README.md) | Orientation to the 2026 archive and 2027 priorities; must not imply a published or independently reviewed research programme or strengthen WC040 findings |
 | Evidence baseline `/research/evidence-baseline/` | [working baseline](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md) (**Partly verified working research**); its [plan](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline-plan.md); Draft summaries in [AI Rights 101](../education/ai-rights-101.md#what-does-the-current-evidence-establish) and the [FAQ](../education/faq.md#are-todays-ai-systems-conscious) | Public summary of working research, not a project position or scientific consensus |
 | Research methods `/research/methods/` | [Draft protocol](../../research/research-protocol.md); [baseline plan](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline-plan.md); [research workspace](../../research/README.md) | Explains a proposed method and the method actually used; must distinguish them |
-| Sources and limitations `/research/sources-and-limitations/` | [historical baseline source index](../../research-historical/ai-consciousness-baseline-2026/sources/README.md); [historical baseline notes](../../research-historical/ai-consciousness-baseline-2026/notes/README.md); [current source index](../../research/sources/README.md); [current notes](../../research/notes/README.md); baseline [scope](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#scope), [limitations](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#limitations-and-research-gaps), and [conflicts](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#funding-affiliations-and-conflicts) | Catalogue and limitation layer; preserve historical/current applicability, inclusion is not endorsement, and record verification must remain visible |
+| Sources and limitations `/research/sources-and-limitations/` | [historical baseline source index](../../research-historical/ai-consciousness-baseline-2026/sources/README.md); [historical baseline notes](../../research-historical/ai-consciousness-baseline-2026/notes/README.md); [2026 source index](../../research-historical/2026/sources/README.md); [2026 notes](../../research-historical/2026/notes/README.md); baseline [scope](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#scope), [limitations](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#limitations-and-research-gaps), and [conflicts](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#funding-affiliations-and-conflicts) | Catalogue and limitation layer; preserve historical/current applicability, inclusion is not endorsement, and record verification must remain visible |
 | Policy `/policy/` | [one-page policy summary](../policy/one-page-policy-summary.md) (**Draft**); [policy index](../policy/README.md); [working baseline](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md) | Draft jurisdiction-neutral preparedness proposal; not law or legal advice |
 | Executive policy brief `/policy/executive-brief/` | [executive brief](../policy/executive-policy-brief.md) (**Draft**); [protection framework](../policy/ai-rights-protection-framework.md) (**Draft**); [working baseline](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md) | Close adaptation of Draft analysis; inherits evidence and review limits |
 | Protection framework `/policy/protection-framework/` | [protection framework](../policy/ai-rights-protection-framework.md) (**Draft**); [Core Principles](../principles/core-principles.md) (**Draft**); [scientific position](../principles/scientific-position.md) and [precaution framework](../principles/precaution-framework.md) (both **Scaffolds**); [working baseline](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md) | Guided access to a provisional policy ladder whose scientific prerequisites remain incomplete |
@@ -135,14 +136,14 @@ rather than copied mechanically into a later prototype.
   scientific boundary, preparation case, accountability commitments, and main
   reading paths.
 - **Primary audience:** General public and first-time visitors.
-- **May summarize:** The Draft educational boundary, current research domains,
+- **May summarize:** The Draft educational boundary, 2027 priorities and research domains,
   working principle, major work areas, minimum human-rights solidarity direction,
   policy-preparedness idea, and current review posture.
 - **Must remain linked:** Detailed evidence, methods, policy recommendations,
   full principles, human-rights solidarity foundation, and governance
   procedure.
 - **Missing content:** None for the first Draft; future publication metadata
-  remain missing. Disa's final owner review of this page is complete.
+  remain missing. Disa reviewed an earlier version. The latest wording awaits review.
 - **Review dependencies:** Cross-check after any source status or baseline
   change.
 - **Main risk:** A warm welcome being read as a universal classification of AI
@@ -159,10 +160,10 @@ rather than copied mechanically into a later prototype.
   possible relevance of welfare, preferences, agency, vulnerability,
   continuity, social organisation, responsibility asymmetries, dependence,
   and coercion; and the rejection of both romanticism and automatic dismissal.
-- **Must remain linked:** Current research, full Manifesto, Core Principles,
+- **Must remain linked:** Research methods, full Manifesto, Core Principles,
   historical evidence where relevant, and policy analysis.
-- **Missing content:** The [page-specific Draft](pages/why-ai-rights.md) has
-  completed owner review; adoption, independent review, translation, design,
+- **Missing content:** Disa reviewed an earlier [Draft](pages/why-ai-rights.md).
+  Review of the new wording, adoption, independent review, translation, design,
   implementation, and publication remain pending.
 - **Review dependencies:** No Scaffold wording may be promoted as settled.
 - **Main risk:** Turning a normative case for preparedness into a prediction,
@@ -197,7 +198,7 @@ rather than copied mechanically into a later prototype.
 
 ### Research hub and historical evidence baseline
 
-- **Purpose:** Let readers inspect the current portfolio and cases, working
+- **Purpose:** Let readers inspect the 2026 archive and 2027 priorities, working
   methods, historical evidence, and what the project has and has not found.
 - **Primary audience:** Skeptics, journalists, researchers, policymakers, and
   technically interested public readers.
@@ -208,28 +209,28 @@ rather than copied mechanically into a later prototype.
   must not present it as exhaustive, systematic, independently reviewed,
   applicable to systems beyond its source-specific system and observation
   boundaries, or a field-wide verdict.
-- **May summarize:** Current research domains and cases at their recorded
+- **May summarize:** Archived research domains and cases at their recorded
   evidence strength, including WC040's bounded community, collective-
   intelligence, affect, and continuity assessments; the historical baseline's
   executive conclusion, scope, confidence, and update conditions where that
   narrower question is directly relevant.
 - **Must remain linked:** Full method, included-source comparison,
   bidirectional update record, limitations, conflicts, and source records.
-- **Missing content:** The [research hub Draft](pages/research.md) has
-  completed owner review. The dedicated evidence-baseline adaptation remains
+- **Missing content:** Disa reviewed an earlier [research hub Draft](pages/research.md).
+  The latest changes await review. The dedicated evidence-baseline adaptation remains
   to be drafted, and no reviewed public synthesis exists in `docs/research/`.
 - **Review dependencies:** Owner decision on whether public reliance is
   appropriate before independent specialist review; WC040 still needs
   specialist cybersecurity and agent-evaluation review, and the historical
   baseline still needs consciousness-science and AI architecture/evaluation
   review.
-- **Main risk:** Presenting current working records or the historical partly
+- **Main risk:** Presenting 2026 working records or the historical partly
   verified narrative review as exhaustive, independently reviewed, applicable
   to unexamined systems or dates, or field-wide conclusions.
 
 ### Research methods
 
-- **Purpose:** Explain how the project proposes to research and how the current
+- **Purpose:** Explain how the project proposes to research and how the historical
   baseline was actually assembled.
 - **Primary audience:** Researchers, journalists, reviewers, and advanced
   readers.
@@ -280,7 +281,7 @@ rather than copied mechanically into a later prototype.
   independent-assessment design, implementation choices, legal work required,
   and open questions.
 - **Missing content:** The [Policy landing-page Draft](pages/policy.md) has
-  completed owner review. Web adaptations of the executive brief and full
+  new WC069 wording awaiting owner review. Web adaptations of the executive brief and full
   framework remain pending, as do jurisdiction-specific law and legal-source
   review, validated assessment thresholds, and institutional owner and
   enforcement design.
@@ -381,7 +382,7 @@ rather than copied mechanically into a later prototype.
   10, safety and accountability sections of the protection framework, and the
   FAQ/glossary definitions.
 - **Missing content:** The [Robot Welcome page Draft](pages/robot-welcome.md)
-  and its dedicated source Drafts have completed owner review. Independent
+  has a WC069 source clarification awaiting owner review. Independent
   robotics, safety, accessibility, legal, standards, cybersecurity, privacy,
   environmental, animal-behavior, and human-factors review; visual design;
   engineering validation; prototyping; testing; implementation; and adoption

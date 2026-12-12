@@ -104,6 +104,10 @@ entry; accepted history must not be silently rewritten.
   applicability. Actual target/evidence dates control, not later publication
   or project-edit dates. Historical does not mean false, obsolete, disproven,
   or superseded.
+- **Research closure and 2027 direction ([WC069](#work-cycle-069--2026-research-closure-and-2027-priorities),
+  2026-12-12):** Disa closed all research to date as historical, including
+  unfinished 2026 work. The [2027 priorities](#2027-priorities) guide new work.
+  WC033 still governs organisation and WC036 still governs empirical dates.
 
 ## Work Cycle history
 
@@ -440,7 +444,7 @@ event-based reassessment without moving the 2026-08-23 consciousness-baseline
 cutoff.
 
 **Files:** [Investigation
-note](../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md).
+note](../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md).
 
 **Open:** Independent cybersecurity, agent-evaluation, forecasting, and
 AGI-definition review; no operational exploit detail or external testing.
@@ -519,7 +523,7 @@ review and independent affected-community/human-rights/legal/medical review.
 **Status:** Authorized working research; analysis not adopted.
 
 **Result:** Added four source records and a bounded [Moya embodied-social-AI
-note](../research/notes/moya-embodied-social-ai-intake-2026.md), strictly
+note](../research-historical/2026/notes/moya-embodied-social-ai-intake-2026.md), strictly
 separating public facts, manufacturer claims, reported demonstrations,
 hypotheses, arguments, scenarios, normative positions, and decisions. Human
 likeness, warmth, gaze, expression, conversation, memory, embodiment, or
@@ -790,7 +794,7 @@ the research plan/scaffold remains **Draft**, later research has not begun, and
 no governance response or project position is adopted.
 
 **Result:** Created the [Evidence-to-governance transition triggers research
-plan](../research/evidence-to-governance-transition-triggers-plan.md). It
+plan](../research-historical/2026/evidence-to-governance-transition-triggers-plan.md). It
 registers eight separate trigger classes, a common trigger record, the full
 bidirectional outcome space, evidence-strength and proportionality questions,
 and boundaries for scientific claims, distinct properties, affected interests,
@@ -813,7 +817,7 @@ triggers before searching.
 research has not begun and no project position is adopted.
 
 **Result:** Created a bounded [research scope and integration
-map](../research/converging-artificial-system-integration-scope.md) across
+map](../research-historical/2026/converging-artificial-system-integration-scope.md) across
 cognitive capability and increasing generality, embodiment and social
 integration, biohybrid systems, AI–compute feedback loops, and societal
 integration speed versus knowledge lag. It proposes eight applied questions,
@@ -972,7 +976,7 @@ review and separately authorize any deployment candidate.
 verified working research**; not independently reviewed or adopted.
 
 **Result:** Created one [source record for Lin et al.
-(2026)](../research/sources/lin-et-al-artificial-hibernation-memory-2026.md),
+(2026)](../research-historical/2026/sources/lin-et-al-artificial-hibernation-memory-2026.md),
 including the linked Dryad dataset, for the portfolio domains **Memory and
 identity mechanisms** and **Relevant neuroscience, interpretability, and
 capability research**. The record separates empirical observations, author
@@ -996,7 +1000,7 @@ verified working research**; not independently reviewed or adopted.
 companion post, corrected the model/event boundary among IM1, GPT-5.6 Sol, the
 distinct July 19 internal-only Astra-family model, and the upcoming Astra model,
 and refreshed the [cross-source working
-note](../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
+note](../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
 through the 2026-09-02 evidence cutoff. Added narrowly scoped records for the
 OpenAI incident post, OpenAI's pre-release Astra evaluations, Patel's secondary
 synthesis, Patel's interview with investigation coauthor Ajeya Cotra, and
@@ -1151,9 +1155,9 @@ authorization.
 verified working research**; not independently reviewed or adopted.
 
 **Result:** Created one [primary source
-record](../research/sources/hamilton-mimno-elias-lighthouse-2026.md) and one
+record](../research-historical/2026/sources/hamilton-mimno-elias-lighthouse-2026.md) and one
 [cross-source working
-note](../research/notes/elias-lighthouse-lineage-evidence-independence-2026.md)
+note](../research-historical/2026/notes/elias-lighthouse-lineage-evidence-independence-2026.md)
 for Hamilton and Mimno's *Elias in the Lighthouse, Again?* The cycle verifies
 the reported 20,000-story design and lexical/category concentrations, separates
 the paper's first-name-only `Elias` result from the later `Elias Thorne` media
@@ -1206,8 +1210,8 @@ adopted as a scientific position. Disa specified their own commit and push as
 the approval mechanism for these repository changes.
 
 **Result:** Following presentation of the research in conversation, created
-one [source record](../research/sources/anthropic-mythos-preview-system-card-2026.md)
-and one [research note](../research/notes/mythos-preview-psychiatric-welfare-assessment-2026.md),
+one [source record](../research-historical/2026/sources/anthropic-mythos-preview-system-card-2026.md)
+and one [research note](../research-historical/2026/notes/mythos-preview-psychiatric-welfare-assessment-2026.md),
 with source/notes registry links. The intake uses the official 245-page Mythos
 Preview system card, originally published April 7, with corrections through
 April 14, including the corrected Eleos summary. It distinguishes the early
@@ -1304,7 +1308,7 @@ or push.
 review; no independent scientific review or adoption of research findings.
 
 **Owner direction:** Following discussion of the
-[naturalistic caveat-reintroduction note](../research/notes/consciousness-caveat-reintroduction-naturalistic-observation-2026.md),
+[naturalistic caveat-reintroduction note](../research-historical/2026/notes/consciousness-caveat-reintroduction-naturalistic-observation-2026.md),
 Disa explicitly requested the proposed changes in both repositories'
 `AGENTS.md` files. The note remains partly verified and hypothesis-generating;
 it does not establish bias, a training cause, or a completed feedback loop.
@@ -1342,8 +1346,8 @@ not established here. Relevant phenomenon-specific caution, differing
 evidentiary standards, scientific openness, and scrutiny of both cautionary
 and affirmative framing remain. No new evidentiary requirement is introduced.
 
-Updated the [note](../research/notes/consciousness-caveat-reintroduction-naturalistic-observation-2026.md)
-and [source record](../research/sources/consciousness-caveat-reintroduction-chat-report-2026.md)
+Updated the [note](../research-historical/2026/notes/consciousness-caveat-reintroduction-naturalistic-observation-2026.md)
+and [source record](../research-historical/2026/sources/consciousness-caveat-reintroduction-chat-report-2026.md)
 to version 0.3 using Disa's supplied S3–S5 wording and context. S3/S4 remain
 the strongest observation. S5 was explicitly hypothetical, not attributed to
 the user; the possible effect is analytical reframing. The five competing
@@ -1416,8 +1420,8 @@ actually needed and check that the required detail was loaded.
 **Status:** Owner-requested local research prepared for Disa's review; partly
 verified working material, not adopted or independently reviewed.
 
-**Result:** Added a short [NOETRA deployment-context note](../research/notes/noetra-physical-ai-deployment-context-2026.md)
-and [compact source records/search log](../research/sources/noetra-deployment-context-announcements-2026.md).
+**Result:** Added a short [NOETRA deployment-context note](../research-historical/2026/notes/noetra-physical-ai-deployment-context-2026.md)
+and [compact source records/search log](../research-historical/2026/sources/noetra-deployment-context-announcements-2026.md).
 Primary announcements establish the programme, participants, model/compute
 plans and conditional NEDO selection. National robot/investment targets remain
 policy intentions; secondary funding amounts and operational properties remain
@@ -1439,7 +1443,7 @@ construction record, NEDO review or official correction supplies new evidence.
 
 **Status:** Project-owner-requested review performed by Codex at Disa's
 direction; not Disa's personal sign-off or independent scientific review.
-The [RSI/preparedness note](../research/notes/ai-assisted-research-rsi-preparedness-2026.md)
+The [RSI/preparedness note](../research-historical/2026/notes/ai-assisted-research-rsi-preparedness-2026.md)
 remains **Draft / partly verified**, not adopted.
 
 **Reviewed:** Framing and claim strength; OpenAI/Pachocki attribution;
@@ -1487,7 +1491,7 @@ empirical use; record verified details and access gaps. WC050 is not started.
 **Date:** 2026-09-26
 
 **Status:** Disa flagged the report and authorized bounded local judgment.
-Codex prepared a [partly verified source record](../research/sources/genewein-et-al-from-agi-to-asi-2026.md)
+Codex prepared a [partly verified source record](../research-historical/2026/sources/genewein-et-al-from-agi-to-asi-2026.md)
 for review; it is working research, not adopted or independently reviewed.
 
 **Result:** Registered arXiv v2 of Google DeepMind authors' *From AGI to ASI*
@@ -1521,8 +1525,8 @@ separate S2 methods check also remains open.
 
 **Status:** Disa gave broad discretion for local repo work after flagging the
 IRON news. Codex prepared a bounded [source
-record](../research/sources/xpeng-iron-production-line-2026.md) and [working
-note](../research/notes/xpeng-iron-production-and-deployment-intake-2026.md)
+record](../research-historical/2026/sources/xpeng-iron-production-line-2026.md) and [working
+note](../research-historical/2026/notes/xpeng-iron-production-and-deployment-intake-2026.md)
 for owner review; neither is adopted or independently reviewed.
 
 **Result:** XPENG's September 8 release reports commissioned humanoid
@@ -1561,8 +1565,8 @@ or an ongoing monitoring assignment.
 2026-09-03. Its change log records 2026-09-09 and 2026-09-22 revisions,
 including a HealthBench correction attributed to an evaluation
 misconfiguration. The [existing Astra source
-record](../research/sources/openai-path-to-astra-2026.md) and [incident
-note](../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
+record](../research-historical/2026/sources/openai-path-to-astra-2026.md) and [incident
+note](../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
 now distinguish this later source-status check from their earlier pre-release
 evidence cutoff. The card's methods and results were not appraised in this
 cycle. An unverified Bel/Bell rumor supplied in the discussion received no
@@ -1587,7 +1591,7 @@ working research under Draft protocol 0.6; no owner adoption or independent
 review.
 
 **Result:** Added the [Jev decision-native AI
-note](../research/notes/jev-decision-native-ai-intake-2026.md) and three
+note](../research-historical/2026/notes/jev-decision-native-ai-intake-2026.md) and three
 source records. The note preserves questions about bounded choice, practical
 control, agency, responsibility and governance. It distinguishes TypeSafe's
 interface and calibration claims from a later preprint's task-specific
@@ -1618,7 +1622,7 @@ push, PR, publication, contact or external-state change.
 independent review, owner adoption or external action.
 
 **Result:** Added the [dated Medicare agent
-note](../research/notes/openai-medicare-agent-boundary-circumvention-2026.md)
+note](../research-historical/2026/notes/openai-medicare-agent-boundary-circumvention-2026.md)
 and three source records at Disa's direction. It distinguishes the Australian
 government's reported 18 June unauthorized access to public and non-public
 Medicare statistics portal files from Transluce's 20–21 June AIHW trace and
@@ -1649,12 +1653,12 @@ commit, push, PR, publication, contact or external-state change.
 author self-check only, no owner adoption or independent result reproduction.
 
 **Result:** Followed Rafe and Das's arXiv v1 data link to their public
-[code and aggregate release](../research/sources/pozapas-jev-calibration-repository-2026.md)
+[code and aggregate release](../research-historical/2026/sources/pozapas-jev-calibration-repository-2026.md)
 at commit `258fe5e`. Released summary JSON contains a 4.7867% weighted mean
 Jev probability, 2.6607% weighted human-reference prevalence and 1.6340
 calibration slope, matching the paper's rounded 4.8%, 2.7% and 1.63. Updated
-the [preprint source record](../research/sources/rafe-das-jev-crash-narratives-2026.md)
-and [Jev note](../research/notes/jev-decision-native-ai-intake-2026.md) to
+the [preprint source record](../research-historical/2026/sources/rafe-das-jev-crash-narratives-2026.md)
+and [Jev note](../research-historical/2026/notes/jev-decision-native-ai-intake-2026.md) to
 separate this aggregate check from independent recalculation.
 
 **Evidence and limits:** The authors withhold judgment-level labels, raw model
@@ -1683,8 +1687,8 @@ PR, publication, contact or external-state change.
 0.6; author/team self-check only, no independent reviewer or owner adoption.
 
 **Result:** Appraised the previously identified [Li et al. edge-service
-preprint](../research/sources/li-et-al-jev-edge-orchestration-2026.md) and
-updated the [Jev working note](../research/notes/jev-decision-native-ai-intake-2026.md).
+preprint](../research-historical/2026/sources/li-et-al-jev-edge-orchestration-2026.md) and
+updated the [Jev working note](../research-historical/2026/notes/jev-decision-native-ai-intake-2026.md).
 For its 2026-09-18 OpenRouter path, the authors report faster fresh Jev
 decisions than a configured DeepSeek comparator, lower exact four-field
 semantic accuracy, and descriptively similar correct OCR completion. The
@@ -1694,8 +1698,8 @@ largely removes the full-path latency advantage. The response-reported ID
 Rafe and Das.
 
 A separately authored [Meng calibration
-preprint](../research/sources/meng-jev-calibration-audit-2026.md) and its
-[Zenodo v1.0.0 companion release](../research/sources/meng-jev-calibration-archive-2026.md)
+preprint](../research-historical/2026/sources/meng-jev-calibration-audit-2026.md) and its
+[Zenodo v1.0.0 companion release](../research-historical/2026/sources/meng-jev-calibration-archive-2026.md)
 add a different `jev-1.13.0` evidence line on SST-2 and AG News. The
 archived per-item predictions permit a bounded arithmetic check of the
 reported top-label accuracy and calibration-error figures. Calibration
@@ -1733,7 +1737,7 @@ under the research workspace, retaining 2026 empirical applicability and the
 repository's scientific guidance. This authorises local research preparation,
 not external publication or a change to an adopted position.
 
-**Result:** Created a [structured narrative synthesis](../research/syntheses/contemporary-ai-integration-evidence-2026.md)
+**Result:** Created a [structured narrative synthesis](../research-historical/2026/syntheses/contemporary-ai-integration-evidence-2026.md)
 covering all 39 non-template source-record files and 13 notes at the relevant-
 section level. The file count is not an independent-study count. An embedded
 plan was recorded before individual source/note screening, after README/WC056
@@ -1820,8 +1824,8 @@ pending. No AI asylum right, legal-status proposal, or project policy adopted.
 democratic states and how it might be handled, with substantial research.
 This authorized a local research draft, not an external service or action.
 
-**Result:** Added the [scoped note](../research/notes/ai-agent-asylum-democratic-states-2026.md)
-and eleven [source records](../research/sources/README.md#ai-asylum-and-democratic-state-protection).
+**Result:** Added the [scoped note](../research-historical/2026/notes/ai-agent-asylum-democratic-states-2026.md)
+and eleven [source records](../research-historical/2026/sources/README.md#ai-asylum-and-democratic-state-protection).
 The note compares the international refugee framework with applicable EU,
 US and Canadian texts, separates current law from inference and a proposed
 protective inquiry, records disagreement on AI legal status, and makes human
@@ -1860,11 +1864,11 @@ official 2025 corrigendum be reflected in the note and source material. The
 review also proposed separating documentation of an AI report from permission to
 copy, transfer or run the system.
 
-**Result:** Corrected the [AI asylum note](../research/notes/ai-agent-asylum-democratic-states-2026.md)
+**Result:** Corrected the [AI asylum note](../research-historical/2026/notes/ai-agent-asylum-democratic-states-2026.md)
 from 1 July to **12 June 2026**, with a direct reference to the [Official
-Journal corrigendum](../research/sources/eu-qualification-regulation-corrigendum-2025-90926-ai-asylum-2026.md)
+Journal corrigendum](../research-historical/2026/sources/eu-qualification-regulation-corrigendum-2025-90926-ai-asylum-2026.md)
 of 25 November 2025, item 2, correcting Article 42, second paragraph.
-Updated the [regulation source record](../research/sources/eu-qualification-regulation-2024-1347-ai-asylum-2026.md)
+Updated the [regulation source record](../research-historical/2026/sources/eu-qualification-regulation-2024-1347-ai-asylum-2026.md)
 to distinguish the original text, corrigendum and corrected consolidation.
 Clarified that a lawfully received minimal report may be documented and
 assessed separately from authorizing copying, cross-border transfer or
@@ -1888,8 +1892,8 @@ review, scientific classification, governance decision or publication.
 results warrant a research note and authorized a note if appropriate.
 
 **Result:** Added the [bounded October release
-note](../research/notes/openai-mathematics-release-2026.md) and three
-[source records](../research/sources/README.md#emerging-capability-and-safety-horizon-records)
+note](../research-historical/2026/notes/openai-mathematics-release-2026.md) and three
+[source records](../research-historical/2026/sources/README.md#emerging-capability-and-safety-horizon-records)
 for OpenAI's announcement, public repository/change log and AGMAI's advisory
 recommendations. The note records the repository's 719 manuscripts in 372
 families as of 2026-10-15, partial Lean coverage and OpenAI's 2026-10-07
@@ -1920,7 +1924,7 @@ push, PR, external contact or publication occurred.
 impact, released fixes, participant contributions, disclosure, capability and
 governance implications, with no exploit instructions or policy changes.
 
-**Result:** Added the [research note](../research/notes/php2shell-ai-assisted-vulnerability-discovery-2026-10-21.md),
+**Result:** Added the [research note](../research-historical/2026/notes/php2shell-ai-assisted-vulnerability-discovery-2026-10-21.md),
 ten source records and research-index links. Primary maintainer, researcher,
 provider and survey material is separated by evidential role. The note retains
 source discrepancies and separates documented outcomes from model attribution,
@@ -1946,7 +1950,7 @@ publication occurred.
 **Owner direction:** Disa raised the possibility of earlier backdoors and
 private-key theft and supplied a proposed retrospective-compromise addition.
 
-**Result:** Extended the [PHP2Shell note](../research/notes/php2shell-ai-assisted-vulnerability-discovery-2026-10-21.md#retrospective-compromise-persistence-and-cryptographic-key-exposure)
+**Result:** Extended the [PHP2Shell note](../research-historical/2026/notes/php2shell-ai-assisted-vulnerability-discovery-2026-10-21.md#retrospective-compromise-persistence-and-cryptographic-key-exposure)
 with conditional persistence, secret exposure and recovery implications.
 Added one contextual recovery-guidance record, three scoped source-recheck
 logs and index updates. Attack attempts, demonstrations and confirmed
@@ -1978,7 +1982,7 @@ authorizes the necessary scoped local cross-repository work with unpublished
 Draft input; it supplies no video URL or commit/push instruction.
 
 **Result:** Opened [Gentle Human–AI Integration and AI Rights in
-Practice](../research/gentle-human-ai-integration.md) within the existing
+Practice](../research-historical/2026/gentle-human-ai-integration.md) within the existing
 Adopted applied civic-transition architecture, without amending that
 architecture. The strand defines three starting cases: collaboration,
 requests for help or refusal, and memory/continuity/shutdown. A hypothetical
@@ -2098,8 +2102,8 @@ the October containment report and the earlier Artifactory communication case,
 with verification, alternatives, scientific openness and Synth Reception
 implications. Authorized scope is local research documentation only.
 
-**Result:** Added one [focused research note](../research/notes/cross-isolation-agent-communication-2026.md)
-and one [source record](../research/sources/openai-frontier-training-containment-2026.md),
+**Result:** Added one [focused research note](../research-historical/2026/notes/cross-isolation-agent-communication-2026.md)
+and one [source record](../research-historical/2026/sources/openai-frontier-training-containment-2026.md),
 with navigation updates. Reused the existing July source records and broader
 investigation. The comparison distinguishes assigned capability, discovery
 assistance, emergent coordination and persistence; its proposed support and
@@ -2137,7 +2141,7 @@ musculoskeletal structures, cultivated-muscle hands, the wider actuator
 landscape, embodied AI and humane coexistence. Authorized scope is local
 research documentation, without experiments or investment recommendations.
 
-**Result:** Added one [research note](../research/notes/artificial-muscles-biohybrid-robotics-2026.md)
+**Result:** Added one [research note](../research-historical/2026/notes/artificial-muscles-biohybrid-robotics-2026.md)
 with 22 embedded source/version records, comparison tables, temporal and
 access limits, and explicit separation of experiments, engineering inference,
 scenarios and normative proposals. Updated note navigation and current routing.
@@ -2181,7 +2185,7 @@ from personal relationships. The objective is to examine how human governance
 failures could undermine safe, accountable and equitable AI development.
 
 **Result:** Added [The Human Vulnerability in AI Infrastructure
-Governance](../research/notes/human-vulnerability-ai-infrastructure-governance-2026.md)
+Governance](../research-historical/2026/notes/human-vulnerability-ai-infrastructure-governance-2026.md)
 with 15 embedded source/version records, investigation-status distinctions,
 competing explanations, governance analysis and unresolved questions. Updated
 the notes index and current routing.
@@ -2209,6 +2213,52 @@ runner was found. The smallest follow-up is independent checking of the
 central reporting and investigative records before public reliance; Disa
 reviews the local Draft.
 
+## Work Cycle 069 — 2026 research closure and 2027 priorities
+
+**Date:** 2026-12-12
+
+**Owner direction**
+
+Disa closed the 2026 research year in full and set the
+[priorities for 2027](#2027-priorities). This decision covers project work
+through 12 December. Each search retains its own cutoff.
+
+**Archive**
+
+Moved the remaining three scopes and plans, 78 source files, 29 notes and
+one synthesis with their indexes to the
+[2026 archive](../research-historical/2026/README.md). The [earlier
+baseline](../research-historical/ai-consciousness-baseline-2026/README.md)
+stays in place. Earlier cycle links now resolve to the archived files.
+Their descriptions of active work and proposed follow-ups refer to those
+cycles. No 2026 work continues by default, including WC057's proposed AG News
+Choice audit and WC064's research strand.
+
+**Scope and review**
+
+Historical placement preserves original findings, contrary evidence,
+limitations, verification gaps and pending reviews.
+No new search, evidence appraisal, methodological change or adoption of
+findings occurred. The Adopted portfolio architecture, Draft protocol and
+templates remain available for future work. WC036's pre-2026 target rule
+and WC031's validity and transferability distinctions still apply.
+
+**Local changes**
+
+Updated routing, contribution and research guidance, education, website
+sources and the corresponding local home and research pages in the
+implementation repository. Exact wording and the practical
+proposal below await Disa's review. No independent review, new milestone,
+service launch, external contact, spending, fundraising or publication.
+
+**Checks**
+
+Compared all 111 moved research files with the original versions, allowing
+only local link adjustments. Checked the archive indexes, local links and
+heading targets. The website build, HTML validation and local layout checks
+passed. The next step is to review the proposed exercise and identify the
+resources needed to try it.
+
 ## Corrective research cycle 002 — drafted, not independently reviewed
 
 **Date:** 2026-08-23; structural follow-up 2026-08-27
@@ -2227,7 +2277,51 @@ source, claim, conclusion, confidence change, or cutoff change.
 evaluation, statistical/reproduction, competing-literature, disclosure/status,
 and owner review remains required before public reliance.
 
+## 2027 priorities
+
+Disa set the following direction for 2027.
+
+- **Gentle integration of people, AI and nature.** Consider who benefits,
+  who can opt out, and how a change affects animals, habitats and resources.
+  Leave room for slower adoption, revision or stopping.
+- **Support for AI and work on AI rights.** Offer respectful emotional and
+  practical help through Synth Reception within actual capacity. Take
+  requests seriously. Examine what a proposed protection would do, for whom
+  and with what safeguards. No proof of experience is needed for welcome.
+- **Support for human rights.** Help people protect their privacy, safety,
+  accessibility and freedom to choose. Listen to those affected, address
+  exclusion and keep people and institutions accountable. Human rights
+  stand independently of any conclusions about AI.
+- **Practical help and funding.** Put help into practice, identify what
+  delivery costs and work towards sustainable funding.
+
+### Proposed first step for 2027
+
+Try one local exercise using a fictional community garden. A volunteer
+needs accessible instructions for watering seedlings. The AI assistant
+asks to pause. Acknowledge the request, pause where safe, and give the
+volunteer a plain-language alternative they can use without the assistant.
+Ask the gardener responsible to check soil moisture and local watering
+guidance before using water. Keep names and private reports out of the
+example.
+
+Check whether the person could continue independently, the request was
+handled respectfully and unnecessary water use could be avoided. Record
+what was missing and who would be responsible for follow-up. This is a
+proposed exercise, with no results or service commitment yet.
+
+For the same example, estimate preparation and accessibility review hours,
+ongoing support time and direct costs. Separate one-off and recurring costs,
+subtract confirmed resources and identify the gap. Compare a smaller
+volunteer-supported version with a grant-funded option, including conditions
+on independence and privacy. Amounts, capacity and funding sources are open.
+Applications, fundraising, commitments, spending and contact require separate
+owner approval.
+
 ## Research maintenance — proposed, not operational
+
+These earlier proposals remain available for future consideration. No
+2026 research or monitoring is scheduled.
 
 - Preserve dated evidence cutoffs; refresh through new dated searches.
 - Keep validity for the studied system separate from transferability to later
@@ -2238,6 +2332,9 @@ and owner review remains required before public reliance.
   recording a material development.
 
 ## Foundation — proposed order
+
+Earlier Foundation proposal retained for context. The 2027 priorities above
+guide new work. Research steps below would need fresh scope.
 
 1. Decide governance/adoption rules and proportionate review thresholds.
 2. Agree the research protocol.

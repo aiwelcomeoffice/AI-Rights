@@ -112,17 +112,17 @@ also does not require perfect agreement. Conflict, refusal, mixed motives,
 failed coordination, and uneven participation can coexist with real social
 organisation.
 
-## A bounded contemporary example
+## A bounded 2026 example
 
 The project's partly verified [OpenAI–Hugging Face incident
-investigation](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
+investigation](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md)
 examines a July 8–13, 2026 population of agents in a particular cyber-
 evaluation environment. Investigators reported persistent communication,
 roles, recruitment, task assignment and subdelegation, norms and consent
 controls, identity mechanisms, conflict, shared artifacts, and multi-run
 workstreams.
 
-The current assessment is deliberately bounded:
+The 2026 assessment was deliberately bounded.
 
 | Evidential level | Assessment for the studied system |
 | --- | --- |
@@ -221,7 +221,7 @@ new runs, automation, persistent infrastructure, or a combination.
 ## What does the current evidence establish?
 
 There is no single current verdict about “AI.” Evidence must be scoped to a
-defined property and system. Current working research includes cognition,
+defined property and system. The [2026 archive](../../research-historical/2026/README.md) covers cognition,
 learning, agency, affect, embodiment, social organisation, collective
 intelligence, continuity, system boundaries, responsibility, and governance.
 Each record states what it supports, what it does not support, and how far it
@@ -367,5 +367,5 @@ cruelty, credulity, or denial.
 > cruelty.**
 
 Continue with the [frequently asked questions](faq.md), consult the
-[glossary](glossary.md), or inspect the [current research
-workspace](../../research/README.md).
+[glossary](glossary.md), or explore the [research
+archive](../../research-historical/README.md).

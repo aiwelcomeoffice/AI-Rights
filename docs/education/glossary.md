@@ -264,8 +264,9 @@ functional interpretation should state its evidence and competing accounts.
 
 **Working use:** Dated research preserved under
 [`research-historical/`](../../research-historical/README.md), including
-empirical AI work whose relevant studied target predates 2026 for current-
-system applicability.
+all work through the close of the 2026 research year. Separately, the project
+treats empirical AI targets predating 2026 as historical when considering
+applicability to current systems.
 
 **Keep separate from:** False, disproven, obsolete, useless, or superseded.
 Historical placement preserves the original status and validity boundary;
@@ -557,9 +558,9 @@ Protocol](../../research/research-protocol.md#terminology-and-competing-definiti
 the [current research workspace](../../research/README.md), the [Adopted
 Research Portfolio Architecture](../../research/research-portfolio.md), the
 [Draft Converging Artificial-System Integration
-scope](../../research/converging-artificial-system-integration-scope.md), the
+scope](../../research-historical/2026/converging-artificial-system-integration-scope.md), the
 [OpenAI–Hugging Face incident working
-note](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
+note](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
 the [Draft Core Principles](../principles/core-principles.md), and the [Draft AI
 Rights Protection
 Framework](../policy/ai-rights-protection-framework.md#working-distinctions).

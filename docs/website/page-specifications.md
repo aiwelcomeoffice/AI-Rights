@@ -3,8 +3,8 @@
 **Status: Draft**
 
 - **Date prepared:** 2026-08-23
-- **Last substantive update:** 2026-09-28
-- **Authority:** Earlier version reviewed by Disa; WC058 tone addition awaits
+- **Last substantive update:** 2026-12-12
+- **Authority:** Earlier version reviewed by Disa; WC058 and WC069 edits await
   owner review; not adopted
 - **Scope:** Content behavior and page requirements, not visual design or
   implementation
@@ -178,7 +178,7 @@ architecture or authorize design, implementation, or publication.
   should I start?
 - **Page objective:** Establish the systems-first research question and
   scientific boundary, explain preparation under uncertainty, and route
-  readers to learning, current research, human-rights solidarity, policy, and
+  readers to learning, research methods, human-rights solidarity, policy, and
   review status.
 - **Required sections:** Status notice; welcome and central wording; changing
   system types; distinct research domains; observation/interpretation/norm/
@@ -188,10 +188,9 @@ architecture or authorize design, implementation, or publication.
   Principles](../principles/core-principles.md), [Human Rights Solidarity and
   Allyship](../principles/human-rights-solidarity.md), [policy
   summary](../policy/one-page-policy-summary.md),
-  [Governance](../governance/README.md), and the [current research
-  workspace](../../research/README.md).
-- **Status and review notice:** Draft website summary; Disa's final manual
-  review is complete; internal AI-assisted drafting; no independent review;
+  [Governance](../governance/README.md), and the [2027 priorities](../backlog.md#2027-priorities).
+- **Status and review notice:** Draft website summary; WC069 revision awaits
+  owner review; internal AI-assisted drafting; no independent review;
   research statements inherit the system, configuration, date, verification,
   evidence-lineage, and transferability limits of their sources.
 - **Primary call to action:** Learn more.
@@ -229,7 +228,7 @@ architecture or authorize design, implementation, or publication.
 - **Status and review notice:** Draft normative explanation sourced from Drafts
   and a Scaffold; not a scientific result or adopted position.
 - **Primary call to action:** Learn more.
-- **Related pages:** AI Rights 101, current research, historical evidence,
+- **Related pages:** AI Rights 101, research methods, historical evidence,
   core principles, and policy.
 - **Accessibility considerations:** Use concrete examples of preparation;
   define precaution and moral status; do not rely on emotive imagery.
@@ -270,16 +269,16 @@ architecture or authorize design, implementation, or publication.
 - **Required sections:** Kinds of AI system; system boundaries; individual,
   social, collective, affect, continuity, welfare, responsibility, and moral-
   relevance distinctions; observation before classification; bounded WC040
-  case; current/historical research; dignity; safety; accountability; robots;
+  case; research archive; dignity; safety; accountability; robots;
   wider care; project boundaries.
 - **Primary sources:** [AI Rights 101](../education/ai-rights-101.md) and the
   [education index](../education/README.md).
 - **Status and review notice:** Draft close adaptation; no new scientific
-  finding; current and historical records retain their own system,
+  finding; archived records retain their own system,
   configuration, date, verification, lineage, transferability, and review
   limits.
 - **Primary call to action:** Read the evidence.
-- **Related pages:** FAQ, glossary, current research, historical evidence, and
+- **Related pages:** FAQ, glossary, research methods, historical evidence, and
   principles.
 - **Accessibility considerations:** Retain plain-language definitions around
   tables; ensure table comparisons also make sense as linear text.
@@ -306,7 +305,7 @@ architecture or authorize design, implementation, or publication.
 - **Status and review notice:** Draft answers; evidence and policy claims retain
   their source statuses.
 - **Primary call to action:** Learn more through AI Rights 101.
-- **Related pages:** AI Rights 101, glossary, current research, historical
+- **Related pages:** AI Rights 101, glossary, research methods, historical
   evidence, status and review.
 - **Accessibility considerations:** Questions must be real headings with stable
   anchors; disclosure widgets, if used, must be keyboard operable and expose
@@ -332,7 +331,7 @@ architecture or authorize design, implementation, or publication.
 - **Primary sources:** [glossary](../education/glossary.md), Draft protocol
   [terminology](../../research/research-protocol.md#terminology-and-competing-definitions),
   the [current research workspace](../../research/README.md), the [WC040
-  working note](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
+  working note](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
   and the historical baseline [terminology
   register](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#terminology-register).
 - **Status and review notice:** Draft working definitions; no definition
@@ -350,24 +349,24 @@ architecture or authorize design, implementation, or publication.
 - **Route:** `/research/`
 - **Audience:** Skeptics, researchers, journalists, policymakers, and advanced
   public readers.
-- **Reader question:** What does the project investigate now, what do current
+- **Reader question:** What are the 2027 priorities, what do the 2026
   cases support, and how reliable and transferable is the evidence?
 - **Page objective:** Orient readers to the current portfolio, system
-  boundaries, method, contemporary cases, historical research, limitations,
+  boundaries, method, 2026 cases, historical research, limitations,
   and reserved reviewed-output area.
-- **Required sections:** Current research question and domains; system
+- **Required sections:** 2027 direction and 2026 closure; system
   boundaries; claim categories; validity, transferability, and development–
   evidence lag; WC040 community, collective-intelligence, affect, continuity,
-  and limitations; other current case work; historical boundary; source and
+  and limitations; other archived cases; historical boundary; source and
   review paths; update conditions.
 - **Primary sources:** [research workspace](../../research/README.md), [Adopted
   portfolio architecture](../../research/research-portfolio.md), [Draft
   protocol](../../research/research-protocol.md), [WC040 working
-  note](../../research/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
+  note](../../research-historical/2026/notes/openai-hugging-face-incident-and-agi-claims-2026.md),
   [historical research boundary](../../research-historical/README.md), and
   [reviewed-output area](../research/README.md).
 - **Status and review notice:** Working research orientation; portfolio
-  architecture Adopted without adopting underlying findings; current records
+  architecture Adopted without adopting underlying findings; archived records
   partly verified where stated; no independently reviewed public synthesis in
   `docs/research/`.
 - **Primary call to action:** Read the evidence.
@@ -457,13 +456,13 @@ architecture or authorize design, implementation, or publication.
   verification state; evidence lineages; access and language limits; conflicts
   and affiliations; negative/contradictory evidence; correction and update
   log; full source and note indexes.
-- **Primary sources:** [source index](../../research/sources/README.md), [notes
-  index](../../research/notes/README.md), baseline
+- **Primary sources:** [source index](../../research-historical/2026/sources/README.md), [notes
+  index](../../research-historical/2026/notes/README.md), baseline
   [limitations](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#limitations-and-research-gaps),
   and [conflicts](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md#funding-affiliations-and-conflicts).
-- **Status and review notice:** Twenty-one partly verified working source
-  records; inclusion is not endorsement; independent verification remains
-  incomplete.
+- **Status and review notice:** The 2026 archive has 78 source files in
+  addition to the earlier baseline's 21. Preserve each record's verification
+  status. Independent verification remains incomplete.
 - **Primary call to action:** Read the evidence.
 - **Related pages:** Evidence baseline, methods, status and review.
 - **Accessibility considerations:** Source filters, if later implemented, need
@@ -490,7 +489,7 @@ architecture or authorize design, implementation, or publication.
   index](../policy/README.md), and [working
   baseline](../../research-historical/ai-consciousness-baseline-2026/ai-consciousness-evidence-baseline.md).
 - **Status and review notice:** Draft jurisdiction-neutral proposal; not
-  current law or legal advice; final manual owner review complete; no
+  current law or legal advice; WC069 update awaits owner review; no
   external independent review; baseline literature discovery ended
   2026-08-23 and empirical applicability remains source/system-specific.
 - **Primary call to action:** Read the policy brief.
@@ -680,8 +679,8 @@ architecture or authorize design, implementation, or publication.
   and [emergency
   intervention](../policy/ai-rights-protection-framework.md#safety-override-and-emergency-intervention).
 - **Status and review notice:** Draft public adaptation; project-owner and
-  internal AI-assisted review only, with Disa's final manual review
-  complete; no independent robotics, safety, accessibility, legal, standards,
+  internal AI-assisted review only, with WC069 wording awaiting owner
+  review; no independent robotics, safety, accessibility, legal, standards,
   cybersecurity, privacy, environmental, animal-behavior, or human-factors
   review; no engineering validation, certification, product programme,
   compatibility claim, or consciousness finding.

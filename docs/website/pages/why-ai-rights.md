@@ -2,14 +2,14 @@
 
 **Status: Draft — proposed website content under review; not adopted**
 
-- **Last page update:** 2026-09-03
+- **Last page update:** 2026-12-12
 - **Publisher:** AI Welcome Office
 - **Project:** AI Rights & Welcome
 - **Review:** Internal AI-assisted drafting and consistency review; Disa has
-  completed her final manual review; no external independent human or
-  separately commissioned independent AI review
-- **Source relationship:** Draft normative explanation grounded in current
-  education and research, Draft principles and policy, and bounded owner
+  reviewed the earlier wording. The WC069 update awaits review. No external
+  independent human or separately commissioned independent AI review
+- **Source relationship:** Draft normative explanation grounded in
+  education and dated research, Draft principles and policy, and bounded owner
   directions; no scientific or legal position is adopted by this page
 - **Status details:** [How to read project statuses and
   review](governance.md)
@@ -218,5 +218,5 @@ consensus or external endorsement should be inferred.
 ## Next: inspect the evidence
 
 Read [Research and Evidence](research.md) for the current portfolio, working
-method, contemporary cases, historical boundary, and unresolved questions. For
+method, archived cases, historical boundary, and unresolved questions. For
 the longer introduction, see [AI Rights 101](../../education/ai-rights-101.md).
